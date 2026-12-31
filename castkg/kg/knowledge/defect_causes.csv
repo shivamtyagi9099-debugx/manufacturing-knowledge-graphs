@@ -1,0 +1,58 @@
+defect_id,cause_id,source_ids,ref
+DEF-GAS-POROSITY,CAU-AIR-ENTRAPMENT,SRC-HG-P1|SRC-WIKI-DC,Trapped air is a major source of gas porosity; rapid filling causes air entrapment
+DEF-GAS-POROSITY,CAU-EXCESS-DIE-SPRAY,SRC-HG-P3,Lubricant on the dies generates gas when heated by the incoming metal
+DEF-GAS-POROSITY,CAU-EXCESS-PLUNGER-LUBE,SRC-HG-P3,Plunger lubricant is the largest single source of lubricant gas
+DEF-GAS-POROSITY,CAU-WATER-ON-DIE,SRC-HG-P3|SRC-HG-P1,"Steam from leaking water lines, sprayers and hydraulic cylinders"
+DEF-GAS-POROSITY,CAU-POOR-VENTING,SRC-HG-P3,Correct venting problems to reduce trapped air
+DEF-GAS-POROSITY,CAU-VACUUM-FAULT,SRC-HG-P3|SRC-WIKI-DC,Correct vacuum problems; vacuum die casting removes air and gas
+DEF-GAS-POROSITY,CAU-HYDROGEN-IN-MELT,SRC-WIKI-CD|SRC-NPTEL,In aluminium only hydrogen dissolves in significant quantity
+DEF-SHRINK-POROSITY,CAU-HOT-SPOT,SRC-HG-P3|SRC-HG-P4|SRC-DYN,Shrink porosity forms at the last area to solidify; non-uniform wall thickness
+DEF-SHRINK-POROSITY,CAU-LOW-INTENSIFICATION,SRC-HG-P4,Pressure can only feed metal while the casting is semi-solid
+DEF-SHRINK-POROSITY,CAU-THIN-BISCUIT,SRC-HG-P4,Cavity pressure drops rapidly when the biscuit is below the minimum
+DEF-BLISTER,CAU-AIR-ENTRAPMENT,SRC-HG-BL,Blisters: reduce trapped air
+DEF-BLISTER,CAU-EXCESS-DIE-SPRAY,SRC-HG-BL|SRC-HG-P3,Blisters: reduce spray lubricant
+DEF-BLISTER,CAU-EXCESS-PLUNGER-LUBE,SRC-HG-BL|SRC-HG-P3,Blisters: reduce plunger lubricant
+DEF-BLISTER,CAU-WATER-ON-DIE,SRC-HG-BL,Blisters: eliminate water on the die
+DEF-BLISTER,CAU-POOR-VENTING,SRC-HG-BL,Blisters: correct venting problems
+DEF-BLISTER,CAU-VACUUM-FAULT,SRC-HG-BL,Blisters: correct vacuum problems
+DEF-BLISTER,CAU-EARLY-EJECTION,SRC-HG-P3|SRC-HG-BL,Gas pushes up the soft skin when the casting is ejected
+DEF-COLD-SHUT,CAU-LOW-DIE-TEMP,SRC-WIKI-DC,Cold shuts can be caused by cold dies
+DEF-COLD-SHUT,CAU-LOW-METAL-TEMP,SRC-WIKI-DC|SRC-NPTEL,Low metal temperature; metal fronts too cool to fuse
+DEF-COLD-SHUT,CAU-POOR-VENTING,SRC-WIKI-DC|SRC-WIKI-CD,Lack of venting; back pressure from improperly vented cavities
+DEF-COLD-SHUT,CAU-EXCESS-DIE-SPRAY,SRC-WIKI-DC,Too much lubricant
+DEF-COLD-SHUT,CAU-DIRTY-METAL,SRC-WIKI-DC,Dirty metal
+DEF-MISRUN,CAU-LOW-DIE-TEMP,SRC-WIKI-DC,Misruns can be caused by cold dies
+DEF-MISRUN,CAU-LOW-METAL-TEMP,SRC-WIKI-DC|SRC-WIKI-CD|SRC-NPTEL,Low metal temperature / low fluidity
+DEF-MISRUN,CAU-POOR-VENTING,SRC-WIKI-DC|SRC-WIKI-CD,Lack of venting; back pressure
+DEF-MISRUN,CAU-EXCESS-DIE-SPRAY,SRC-WIKI-DC,Too much lubricant
+DEF-MISRUN,CAU-DIRTY-METAL,SRC-WIKI-DC,Dirty metal
+DEF-MISRUN,CAU-THIN-SECTION,SRC-WIKI-CD|SRC-NPTEL,Cross-sections too narrow; long thin sections
+DEF-FLOW-MARKS,CAU-POOR-GATING,SRC-WIKI-DC|SRC-DYN,Poor gating; inadequate gate and runner design
+DEF-FLOW-MARKS,CAU-SHARP-CORNERS,SRC-WIKI-DC,Sharp corners
+DEF-FLOW-MARKS,CAU-EXCESS-DIE-SPRAY,SRC-WIKI-DC,Excessive lubricant
+DEF-FLOW-MARKS,CAU-LOW-DIE-TEMP,SRC-HG-DT,A cold die makes the metal stiffen and form cold-flow wrinkles
+DEF-FLOW-MARKS,CAU-LONG-FILL-TIME,SRC-HG-DT,A cold die can be compensated with a shorter fill time
+DEF-HOT-TEAR,CAU-UNEVEN-COOLING,SRC-DYN,Cracks: rapid cooling and uneven thermal gradients
+DEF-HOT-TEAR,CAU-SHARP-CORNERS,SRC-DYN,Cracks: stress concentration
+DEF-HOT-TEAR,CAU-HOT-SPOT,SRC-WIKI-CD,Hot spots shrink abnormally and can cause cracks
+DEF-HOT-TEAR,CAU-HIGH-METAL-TEMP,SRC-WIKI-CD,Avoid overheating the casting material
+DEF-HOT-TEAR,CAU-LOW-DIE-TEMP,SRC-WIKI-CD,Remedy for hot tears includes increasing mould temperature
+DEF-SOLDERING,CAU-DIE-OVERHEATING,SRC-KOH21|SRC-HG-SOLD|SRC-DYN,Die surface above a critical temperature; localised high temperatures
+DEF-SOLDERING,CAU-HIGH-GATE-VELOCITY,SRC-KOH21|SRC-HG-SOLD,Fast melt washes off the protective film and erodes the die
+DEF-SOLDERING,CAU-LOW-IRON-ALLOY,SRC-WIKI-DC|SRC-KOH21,Low-iron aluminium alloys solder to the die
+DEF-SOLDERING,CAU-UNEVEN-COOLING,SRC-DYN,Uneven cooling
+DEF-SOLDERING,CAU-HIGH-METAL-TEMP,SRC-HG-SOLD,Reducing metal temperature keeps the die steel cooler
+DEF-SOLDERING,CAU-ROUGH-DIE-SURFACE,SRC-HG-SOLD,Polished surfaces and added draft reduce build-up
+DEF-HEAT-CHECK,CAU-THERMAL-CYCLING,SRC-WIKI-DC|SRC-MAGMA|SRC-PAW13|SRC-DYN,Heat checking is cracking of the die surface from large temperature changes every cycle
+DEF-HEAT-CHECK,CAU-SPRAY-THERMAL-SHOCK,SRC-MAGMA|SRC-DYN,Rapid cooling by die spray makes surface stresses tensile; excess overspray
+DEF-HEAT-CHECK,CAU-UNEVEN-COOLING,SRC-DYN,Inadequate cooling makes heat checking worse
+DEF-HEAT-CHECK,CAU-HIGH-METAL-TEMP,SRC-WIKI-DC,Die life depends directly on molten metal temperature and cycle time
+DEF-HEAT-CHECK,CAU-DIE-HEAT-TREATMENT,SRC-PAW13,Heat treatment of the die steel affects heat-checking resistance
+DEF-FLASH,CAU-LOW-CLAMP-FORCE,SRC-DYN,Insufficient machine tonnage
+DEF-FLASH,CAU-DIE-WEAR,SRC-DYN,Die wear or misalignment
+DEF-SCRATCH,CAU-DIE-GALLING,SRC-FAB-GALL,Galling (sheet particles cold-welding onto the die) often is preceded by scratches on the sheet surface
+DEF-SCRATCH,CAU-PANEL-RUBBING,SRC-PAT-DUNNAGE,Dunnage resting on the Class A surfaces of the layer below may mar them
+DEF-DENT,CAU-DEBRIS-ON-BLANK,SRC-FM-WASHER,Debris particles on the stock can damage the surface during stamping
+DEF-DENT,CAU-DIE-SURFACE-DEFECT,SRC-PAT-DING,"Sheet metal dings occur in forming, caused possibly by die and/or tool defects"
+DEF-RUST,CAU-NO-OIL-FILM,SRC-ZERUST,Water removes the protective oils or films that normally slow rust on bare steel
+DEF-RUST,CAU-DAMP-STORAGE,SRC-WIKI-RUST|SRC-ZERUST,Iron rusts in the presence of water or air moisture; high humidity and wet surfaces speed up flash rust

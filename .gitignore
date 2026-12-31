@@ -1,0 +1,20 @@
+.DS_Store
+.env*
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+*.log
+*.pem
+*.key
+*.pth
+*.task
+*.bin
+bin/
+/logs/
+eval/results/
+[Ss][Ee][Tt]*
+*[._ -][Ss][Ee][Tt]*
+
+out/
+.runtime/

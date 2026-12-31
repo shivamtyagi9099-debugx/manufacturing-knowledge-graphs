@@ -1,0 +1,7 @@
+defect_id,procedure_id,source_ids,ref
+DEF-GAS-POROSITY,PRC-VACUUM-IMPREGNATE,SRC-WIKI-PS,Machined die castings that hold fluids are routinely sealed
+DEF-SHRINK-POROSITY,PRC-VACUUM-IMPREGNATE,SRC-WIKI-PS,Die castings commonly contain internal porosity
+DEF-FLASH,PRC-TRIM-FLASH,SRC-WIKI-DC,Flash is separated from the casting as scrap
+DEF-SCRATCH,PRC-REWORK-SCRATCH,SRC-PANELCHECK,PanelCheck repair steps for the scratch class
+DEF-DENT,PRC-REWORK-DENT,SRC-PANELCHECK,PanelCheck repair steps for the dent class
+DEF-RUST,PRC-REWORK-RUST,SRC-PANELCHECK,PanelCheck repair steps for the rust class

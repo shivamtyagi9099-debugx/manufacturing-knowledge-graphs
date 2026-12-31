@@ -1,0 +1,23 @@
+defect_id,method_id,source_ids,ref
+DEF-GAS-POROSITY,IM-XRAY,SRC-WIKI-CD,Detection may require X-ray
+DEF-GAS-POROSITY,IM-CT,SRC-WIKI-CD,Detection may require industrial CT
+DEF-GAS-POROSITY,IM-UT,SRC-WIKI-CD,Detection may require ultrasonic testing
+DEF-GAS-POROSITY,IM-SECTION,SRC-HG-P1|SRC-HG-P3,Examine at 5-10x; gas pores are round and smooth
+DEF-GAS-POROSITY,IM-LEAK,SRC-WIKI-PS,Porosity can prevent pressure tightness
+DEF-SHRINK-POROSITY,IM-SECTION,SRC-HG-P3,Shrink porosity is rough and jagged
+DEF-SHRINK-POROSITY,IM-XRAY,SRC-PLANT,Plant inspection plan
+DEF-SHRINK-POROSITY,IM-CT,SRC-PLANT,Plant inspection plan
+DEF-SHRINK-POROSITY,IM-LEAK,SRC-WIKI-PS,Porosity can prevent pressure tightness
+DEF-BLISTER,IM-VISUAL,SRC-PLANT,Plant inspection plan
+DEF-COLD-SHUT,IM-VISUAL,SRC-PLANT,Plant inspection plan
+DEF-COLD-SHUT,IM-DPI,SRC-WIKI-DPI,Surface-breaking casting defects
+DEF-MISRUN,IM-VISUAL,SRC-PLANT,Plant inspection plan
+DEF-FLOW-MARKS,IM-VISUAL,SRC-DYN,Visible lines or streaks on the surface
+DEF-HOT-TEAR,IM-VISUAL,SRC-PLANT,Plant inspection plan
+DEF-HOT-TEAR,IM-DPI,SRC-WIKI-DPI,Surface-breaking casting defects
+DEF-SOLDERING,IM-VISUAL,SRC-PLANT,Plant inspection plan
+DEF-HEAT-CHECK,IM-VISUAL,SRC-PLANT,Plant inspection plan
+DEF-FLASH,IM-VISUAL,SRC-PLANT,Plant inspection plan
+DEF-SCRATCH,IM-VISUAL,SRC-PANELCHECK,PanelCheck classifies scratches from a camera photo
+DEF-DENT,IM-VISUAL,SRC-PANELCHECK|SRC-PAT-DING,PanelCheck classifies dents from a photo; dings are made visible by stoning the panel
+DEF-RUST,IM-VISUAL,SRC-PANELCHECK,PanelCheck classifies rust from a camera photo

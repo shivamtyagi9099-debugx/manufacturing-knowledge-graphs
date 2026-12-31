@@ -1,0 +1,50 @@
+cause_id,procedure_id,source_ids,ref
+CAU-LOW-DIE-TEMP,PRC-MEASURE-DIE-TEMP,SRC-HG-DT,Measure die temperature on every job
+CAU-LOW-DIE-TEMP,PRC-RAISE-LOCAL-DIE-TEMP,SRC-HG-DT,"Reduce spray, reduce water flow, add overflows"
+CAU-LOW-DIE-TEMP,PRC-RAISE-DIE-TEMP-TCU,SRC-HG-DT,Reduce cycle time; increase hot oil temperature and flow
+CAU-LOW-DIE-TEMP,PRC-SHORTEN-FILL-TIME,SRC-HG-DT,Plunger speed can be exchanged for die temperature
+CAU-LOW-METAL-TEMP,PRC-RAISE-METAL-TEMP,SRC-WIKI-CD|SRC-NPTEL,Increase pouring temperature / superheat
+CAU-HIGH-METAL-TEMP,PRC-LOWER-METAL-TEMP,SRC-WIKI-CD|SRC-HG-SOLD,Avoid overheating; reduce metal temperature
+CAU-LONG-FILL-TIME,PRC-SHORTEN-FILL-TIME,SRC-HG-DT,Shorter fill time
+CAU-POOR-VENTING,PRC-CLEAN-VENTS,SRC-HG-P3|SRC-WIKI-CD,Correct venting problems
+CAU-VACUUM-FAULT,PRC-CHECK-VACUUM,SRC-HG-P3,Correct vacuum problems
+CAU-AIR-ENTRAPMENT,PRC-SET-SHOT-PROFILE,SRC-HG-P1,"Pour rate, delay and slow-shot settings"
+CAU-AIR-ENTRAPMENT,PRC-CHECK-VACUUM,SRC-WIKI-DC,Vacuum removes air before and during injection
+CAU-AIR-ENTRAPMENT,PRC-CLEAN-VENTS,SRC-HG-P3,Reduce trapped air; correct venting
+CAU-EXCESS-DIE-SPRAY,PRC-REDUCE-DIE-SPRAY,SRC-HG-P3|SRC-HG-DT,Reduce die spray
+CAU-EXCESS-PLUNGER-LUBE,PRC-REDUCE-PLUNGER-LUBE,SRC-HG-P3,Check plunger lubricant; fix tip wear
+CAU-WATER-ON-DIE,PRC-FIX-WATER-LEAKS,SRC-HG-P3|SRC-HG-BL,Repair leaks; eliminate water on the die
+CAU-HYDROGEN-IN-MELT,PRC-DEGAS-MELT,SRC-WIKI-CD,Vacuum degassing or gas flushing
+CAU-DIRTY-METAL,PRC-CLEAN-MELT,SRC-WIKI-CD,"Flux, skim dross, ceramic filters"
+CAU-LOW-INTENSIFICATION,PRC-CHECK-INTENSIFICATION,SRC-HG-P4,Pressure timing and minimums
+CAU-HOT-SPOT,PRC-COOL-HOT-SPOT,SRC-HG-P4,Cool the hot spot (moves porosity)
+CAU-HOT-SPOT,PRC-CHECK-INTENSIFICATION,SRC-HG-P4,Intensified pressure matters most for heavy sections
+CAU-HOT-SPOT,PRC-REVIEW-GATING,SRC-DYN,Optimise casting geometry
+CAU-THIN-BISCUIT,PRC-CHECK-INTENSIFICATION,SRC-HG-P4,Check biscuit thickness
+CAU-EARLY-EJECTION,PRC-SLOW-CYCLE,SRC-HG-BL,Slow the cycle to cool the whole die
+CAU-EARLY-EJECTION,PRC-QUENCH-CASTING,SRC-HG-BL,Quench immediately after ejection
+CAU-EARLY-EJECTION,PRC-COOL-HOT-SPOT,SRC-HG-BL,Cool the die where blisters occur
+CAU-DIE-OVERHEATING,PRC-COOL-HOT-SPOT,SRC-HG-SOLD,"Keep the die steel cool (spray, water channels)"
+CAU-DIE-OVERHEATING,PRC-SLOW-CYCLE,SRC-HG-SOLD,Slow the cycle
+CAU-DIE-OVERHEATING,PRC-LOWER-METAL-TEMP,SRC-HG-SOLD,Reduce metal temperature
+CAU-HIGH-GATE-VELOCITY,PRC-REDUCE-GATE-VELOCITY,SRC-HG-SOLD,Keep gate velocity low
+CAU-LOW-IRON-ALLOY,PRC-CHECK-ALLOY,SRC-KOH21,Mn addition for low-iron alloys
+CAU-ROUGH-DIE-SURFACE,PRC-POLISH-DIE,SRC-HG-SOLD,Smooth die surfaces; add draft
+CAU-THERMAL-CYCLING,PRC-DIE-MAINTENANCE,SRC-PLANT,Plant SOP: repair or replace heat-checked inserts
+CAU-THERMAL-CYCLING,PRC-VERIFY-DIE-STEEL,SRC-PAW13,Heat-treatment quality affects heat-checking resistance
+CAU-SPRAY-THERMAL-SHOCK,PRC-REDUCE-DIE-SPRAY,SRC-MAGMA|SRC-HG-DT,"Less, targeted spray reduces spray quench"
+CAU-DIE-HEAT-TREATMENT,PRC-VERIFY-DIE-STEEL,SRC-PAW13,Check hardness and fracture toughness
+CAU-UNEVEN-COOLING,PRC-BALANCE-DIE-COOLING,SRC-DYN|SRC-HG-DT,Improve thermal management
+CAU-UNEVEN-COOLING,PRC-ADJUST-TIMING,SRC-DYN,Adjust process timing
+CAU-SHARP-CORNERS,PRC-REVIEW-GATING,SRC-DYN,Evaluate casting geometry
+CAU-POOR-GATING,PRC-REVIEW-GATING,SRC-DYN,Refine geometry; use flow simulation
+CAU-THIN-SECTION,PRC-REVIEW-GATING,SRC-NPTEL,Avoid long thin sections
+CAU-LOW-CLAMP-FORCE,PRC-CHECK-CLAMP,SRC-DYN,Ensure adequate machine tonnage
+CAU-DIE-WEAR,PRC-DIE-MAINTENANCE,SRC-DYN,Regular die maintenance
+CAU-DIE-WEAR,PRC-CHECK-CLAMP,SRC-DYN,Check alignment and parting line
+CAU-DIE-GALLING,PRC-REMOVE-GALLING,SRC-WIKI-GALL|SRC-FAB-GALL,Lubricants prevent galling; galling starts at a lower pressure on dry die inserts
+CAU-PANEL-RUBBING,PRC-SEPARATE-PANELS,SRC-PAT-DUNNAGE,Slots let the parts nestle so they do not rub against adjacent parts
+CAU-DEBRIS-ON-BLANK,PRC-CLEAN-BLANKS,SRC-FM-WASHER,Counter-rotating brush rolls remove debris particles before stamping
+CAU-DIE-SURFACE-DEFECT,PRC-REPAIR-DIE-SURFACE,SRC-PAT-DING|SRC-PLANT,Dings come from die or tool defects; stoning the panel shows where they are
+CAU-NO-OIL-FILM,PRC-RESTORE-OIL-FILM,SRC-WIKI-RUST|SRC-FM-WASHER,A thin layer of oil protects steel in storage; the washer leaves a fresh oil film
+CAU-DAMP-STORAGE,PRC-DRY-STORAGE,SRC-WIKI-RUST|SRC-ZERUST,Rust is avoided by controlling the moisture in the air; keep parts dry and use VCI packaging

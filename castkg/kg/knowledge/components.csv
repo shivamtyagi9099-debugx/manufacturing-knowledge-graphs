@@ -1,0 +1,16 @@
+id,name,aliases,description,source_ids,process
+CMP-TCU,Thermal control unit (hot oil),thermal control unit|tcu|hot oil unit|oil heater|hot oil,Circulates hot oil through the die to heat it. Keeps the die hot during stoppages. Cools about half as effectively as water.,SRC-HG-DT,die_casting
+CMP-COOLING,Die cooling water circuit,cooling water|water lines|cooling lines|water channels|cooling circuit,"Water channels, hoses and fittings that remove heat from the die.",SRC-HG-DT,die_casting
+CMP-SPRAY,Die spray system,die spray|spray system|spray head|spray nozzles|sprayer,Applies water-based die lubricant (release agent) to the die between shots. The lubricant also helps control die temperature.,SRC-WIKI-DC|SRC-HG-DT,die_casting
+CMP-SHOT-END,"Shot end (sleeve, plunger, lubrication)",shot end|shot sleeve|plunger|plunger tip|injection unit,"Shot sleeve and plunger that push the metal into the die, with the plunger lubrication system.",SRC-WIKI-DC|SRC-HG-P1,die_casting
+CMP-VACUUM,Vacuum system,vacuum system|vacuum unit|vacuum valve|vacuum pump,"Pump, valve and filter that evacuate the cavity and shot system before and during injection.",SRC-WIKI-DC,die_casting
+CMP-DIE,"Die (cavity inserts, gates, vents, overflows)",cavity insert|die insert|vents|overflows|parting line|gates,"The hardened tool-steel die with cavity inserts, gates, vents and overflows.",SRC-WIKI-DC,die_casting
+CMP-HYDRAULICS,Shot hydraulics and intensifier,hydraulics|intensifier|accumulator|hydraulic cylinder,"Hydraulic shot cylinder, accumulator and intensifier that provide the shot speed and final pressure.",SRC-HG-P4,die_casting
+CMP-MELT,Holding furnace and melt treatment,holding furnace|furnace|melt treatment|degasser|ladle,"Holding furnace, ladle and melt-treatment equipment (degassing, drossing, filtering).",SRC-WIKI-CD,die_casting
+CMP-CLAMP,Clamping unit,clamping unit|clamp|tie bars|tie-bar|toggle,Tie bars and locking mechanism that hold the die closed.,SRC-DYN,die_casting
+CMP-THERMOCOUPLE,Die temperature measurement,thermocouple|thermocouples|temperature probe|die probe,Thermocouples in the die and hand-held probes for die temperature.,SRC-HG-DT,die_casting
+CMP-STAMP-DIE,Stamping die,stamping die|press die|draw die|trim die|forming die,"The die set in the press that draws, trims and pierces the steel blank into the panel shape.",SRC-FAB-GALL|SRC-PAT-DING,body_panel
+CMP-BLANK-WASHER,Blank washer (brush rolls),blank washer|brush washer|brush rolls|washer brushes,Brush rolls that clean dirt and debris off the steel blanks before stamping.,SRC-FM-WASHER,body_panel
+CMP-BLANK-OILER,Blank oiler,blank oiler|oiler|oiler nozzles|oil spray bar|blank lubrication,"Puts a fresh, even oil film on the blanks before forming; the oil also protects the steel in storage.",SRC-FM-WASHER,body_panel
+CMP-PANEL-RACKS,Panel racks and storage,panel racks|panel rack|storage racks|dunnage|panel storage,Racks with dunnage that hold finished panels apart during storage and transport.,SRC-PAT-DUNNAGE,body_panel
+CMP-REWORK-BOOTH,Panel rework booth,rework booth|rework station|panel rework|repair booth,"End-of-line booth where panels with scratches, dents or rust are repaired.",SRC-PANELCHECK,body_panel

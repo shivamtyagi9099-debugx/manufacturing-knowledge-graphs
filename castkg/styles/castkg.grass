@@ -1,0 +1,201 @@
+node {
+  diameter: 50px;
+  color: #A5ABB6;
+  border-color: #9AA1AC;
+  border-width: 2px;
+  text-color-internal: #FFFFFF;
+  font-size: 10px;
+}
+
+relationship {
+  color: #A5ABB6;
+  shaft-width: 1px;
+  font-size: 8px;
+  padding: 3px;
+  text-color-external: #000000;
+  text-color-internal: #FFFFFF;
+  caption: "<type>";
+}
+
+node.Defect {
+  color: #E8505B;
+  border-color: #B83A43;
+  text-color-internal: #FFFFFF;
+  diameter: 70px;
+  font-size: 11px;
+  caption: "{name}";
+}
+
+node.Cause {
+  color: #F59E42;
+  border-color: #C77A2C;
+  text-color-internal: #FFFFFF;
+  diameter: 60px;
+  caption: "{name}";
+}
+
+node.ProcessParameter {
+  color: #F7D154;
+  border-color: #C9A93C;
+  text-color-internal: #3B3B3B;
+  diameter: 50px;
+  caption: "{name}";
+}
+
+node.Procedure {
+  color: #4CB782;
+  border-color: #368C61;
+  text-color-internal: #FFFFFF;
+  diameter: 60px;
+  caption: "{name}";
+}
+
+node.InspectionMethod {
+  color: #2BB7B3;
+  border-color: #1F8C89;
+  text-color-internal: #FFFFFF;
+  diameter: 50px;
+  caption: "{name}";
+}
+
+node.Component {
+  color: #8E7CC3;
+  border-color: #6B5C9A;
+  text-color-internal: #FFFFFF;
+  diameter: 55px;
+  caption: "{name}";
+}
+
+node.Part {
+  color: #5B8DEF;
+  border-color: #3F6BC2;
+  text-color-internal: #FFFFFF;
+  diameter: 50px;
+  caption: "{id}";
+}
+
+node.Bin {
+  color: #3A5BA9;
+  border-color: #2A447F;
+  text-color-internal: #FFFFFF;
+  diameter: 45px;
+  caption: "{id}";
+}
+
+node.Machine {
+  color: #1F2D5C;
+  border-color: #0F1A3D;
+  text-color-internal: #FFFFFF;
+  diameter: 65px;
+  font-size: 11px;
+  caption: "{id}";
+}
+
+node.Die {
+  color: #50658F;
+  border-color: #384A6E;
+  text-color-internal: #FFFFFF;
+  diameter: 50px;
+  caption: "{id}";
+}
+
+node.Casting {
+  color: #9FB3C8;
+  border-color: #7C93AB;
+  text-color-internal: #1F2D3D;
+  diameter: 35px;
+  font-size: 8px;
+  caption: "{id}";
+}
+
+node.Inspection {
+  color: #B9C7D6;
+  border-color: #92A3B5;
+  text-color-internal: #1F2D3D;
+  diameter: 35px;
+  font-size: 8px;
+  caption: "{result}";
+}
+
+node.Image {
+  color: #D45DB5;
+  border-color: #A8458E;
+  text-color-internal: #FFFFFF;
+  diameter: 45px;
+  font-size: 8px;
+  caption: "{id}";
+}
+
+node.Source {
+  color: #F2E9C9;
+  border-color: #C8B98A;
+  text-color-internal: #3B3B3B;
+  diameter: 45px;
+  font-size: 8px;
+  caption: "{id}";
+}
+
+node.Document {
+  color: #7A7A7A;
+  border-color: #5A5A5A;
+  text-color-internal: #FFFFFF;
+  diameter: 50px;
+  font-size: 8px;
+  caption: "{title}";
+}
+
+node.Chunk {
+  color: #C9C9C9;
+  border-color: #A0A0A0;
+  text-color-internal: #333333;
+  diameter: 35px;
+  font-size: 8px;
+  caption: "{id}";
+}
+
+node.QARun {
+  color: #111111;
+  border-color: #000000;
+  text-color-internal: #FFFFFF;
+  diameter: 60px;
+  caption: "{mode}";
+}
+
+relationship.CAUSED_BY {
+  color: #E8505B;
+  shaft-width: 2px;
+}
+
+relationship.CORRECTED_BY {
+  color: #4CB782;
+  shaft-width: 2px;
+}
+
+relationship.REQUIRES {
+  color: #5B8DEF;
+}
+
+relationship.STOCKED_IN {
+  color: #3A5BA9;
+}
+
+relationship.FOUND {
+  color: #E8505B;
+}
+
+relationship.SHOWS {
+  color: #D45DB5;
+}
+
+relationship.EQUIPPED_WITH {
+  color: #8E7CC3;
+  caption: "{status}";
+}
+
+relationship.MENTIONS {
+  color: #C9C9C9;
+}
+
+relationship.EVIDENCE {
+  color: #111111;
+}

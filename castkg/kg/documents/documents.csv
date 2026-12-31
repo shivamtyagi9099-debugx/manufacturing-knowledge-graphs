@@ -1,0 +1,29 @@
+id,title,kind,file,source_ids,defect_ids,procedure_ids
+DOC-NOTE-GAS-POROSITY,Technical note: Gas porosity,tech_note,notes/gas_porosity.md,SRC-WIKI-CD|SRC-HG-P1|SRC-HG-P3|SRC-WIKI-PS|SRC-WIKI-DC|SRC-NPTEL,DEF-GAS-POROSITY,
+DOC-NOTE-SHRINK-POROSITY,Technical note: Shrinkage porosity,tech_note,notes/shrinkage_porosity.md,SRC-HG-P3|SRC-HG-P4|SRC-DYN|SRC-WIKI-PS|SRC-PLANT,DEF-SHRINK-POROSITY,
+DOC-NOTE-BLISTER,Technical note: Blisters,tech_note,notes/blister.md,SRC-HG-BL|SRC-HG-P3|SRC-PLANT,DEF-BLISTER,
+DOC-NOTE-COLD-SHUT,Technical note: Cold shut,tech_note,notes/cold_shut.md,SRC-WIKI-CD|SRC-WIKI-DC|SRC-NPTEL|SRC-HG-DT|SRC-WIKI-DPI,DEF-COLD-SHUT,
+DOC-NOTE-MISRUN,Technical note: Misrun,tech_note,notes/misrun.md,SRC-WIKI-CD|SRC-WIKI-DC|SRC-NPTEL|SRC-HG-DT|SRC-PLANT,DEF-MISRUN,
+DOC-NOTE-FLOW-MARKS,Technical note: Flow marks (cold flow),tech_note,notes/flow_marks.md,SRC-WIKI-DC|SRC-DYN|SRC-HG-DT,DEF-FLOW-MARKS,
+DOC-NOTE-HOT-TEAR,Technical note: Hot tears and cracks,tech_note,notes/hot_tear.md,SRC-WIKI-CD|SRC-DYN|SRC-WIKI-DPI|SRC-PLANT,DEF-HOT-TEAR,
+DOC-NOTE-SOLDERING,Technical note: Die soldering,tech_note,notes/soldering.md,SRC-HG-SOLD|SRC-KOH21|SRC-WIKI-DC|SRC-DYN|SRC-PLANT,DEF-SOLDERING,
+DOC-NOTE-HEAT-CHECK,Technical note: Heat checking and heat-check marks,tech_note,notes/heat_check.md,SRC-WIKI-DC|SRC-PAW13|SRC-MAGMA|SRC-DYN|SRC-HG-DT|SRC-PLANT,DEF-HEAT-CHECK,
+DOC-NOTE-FLASH,Technical note: Flash,tech_note,notes/flash.md,SRC-DYN|SRC-WIKI-DC|SRC-PLANT,DEF-FLASH,
+DOC-SOP-01,SOP-01 Die temperature measurement,sop,sops/SOP-01.md,SRC-PLANT,,PRC-MEASURE-DIE-TEMP
+DOC-SOP-02,SOP-02 TCU check and die heating,sop,sops/SOP-02.md,SRC-PLANT,,PRC-RAISE-DIE-TEMP-TCU
+DOC-SOP-03,SOP-03 Die spray set-up,sop,sops/SOP-03.md,SRC-PLANT,,PRC-REDUCE-DIE-SPRAY
+DOC-SOP-04,SOP-04 Shot profile set-up,sop,sops/SOP-04.md,SRC-PLANT,,PRC-SET-SHOT-PROFILE
+DOC-SOP-05,SOP-05 Vacuum system check,sop,sops/SOP-05.md,SRC-PLANT,,PRC-CHECK-VACUUM
+DOC-SOP-06,SOP-06 Melt degassing,sop,sops/SOP-06.md,SRC-PLANT,,PRC-DEGAS-MELT
+DOC-SOP-07,SOP-07 Intensification and biscuit check,sop,sops/SOP-07.md,SRC-PLANT,,PRC-CHECK-INTENSIFICATION
+DOC-SOP-08,SOP-08 Die maintenance (heat checking and wear),sop,sops/SOP-08.md,SRC-PLANT,,PRC-DIE-MAINTENANCE
+DOC-SOP-09,SOP-09 Clamp force and parting line check,sop,sops/SOP-09.md,SRC-PLANT,,PRC-CHECK-CLAMP
+DOC-SOP-10,SOP-10 Leak test and impregnation routing,sop,sops/SOP-10.md,SRC-PLANT,,PRC-VACUUM-IMPREGNATE
+DOC-LOG-2026,"Maintenance log, die casting cell (Sep-Oct 2026)",maintenance_log,logs/maintenance_log_2026.md,SRC-PLANT,,
+DOC-NOTE-SCRATCH,Technical note: Scratches on body panels,tech_note,notes/scratch.md,SRC-PANELCHECK|SRC-WIKI-GALL|SRC-FAB-GALL|SRC-PAT-DUNNAGE|SRC-PLANT,DEF-SCRATCH,
+DOC-NOTE-DENT,Technical note: Dents and dings on body panels,tech_note,notes/dent.md,SRC-PANELCHECK|SRC-PAT-DING|SRC-FM-WASHER|SRC-PLANT,DEF-DENT,
+DOC-NOTE-RUST,Technical note: Rust on body panels,tech_note,notes/rust.md,SRC-PANELCHECK|SRC-WIKI-RUST|SRC-ZERUST|SRC-FM-WASHER|SRC-PLANT,DEF-RUST,
+DOC-SOP-11,SOP-11 Stamping die surface care,sop,sops/SOP-11.md,SRC-PLANT|SRC-WIKI-GALL|SRC-FAB-GALL|SRC-PAT-DING,,PRC-REMOVE-GALLING|PRC-REPAIR-DIE-SURFACE
+DOC-SOP-12,SOP-12 Blank washer and oiler check,sop,sops/SOP-12.md,SRC-PLANT|SRC-FM-WASHER|SRC-WIKI-RUST,,PRC-CLEAN-BLANKS|PRC-RESTORE-OIL-FILM
+DOC-SOP-13,"SOP-13 Panel rework (scratch, dent and rust)",sop,sops/SOP-13.md,SRC-PANELCHECK|SRC-PLANT,,PRC-REWORK-SCRATCH|PRC-REWORK-DENT|PRC-REWORK-RUST
+DOC-SOP-14,SOP-14 Panel racks and storage,sop,sops/SOP-14.md,SRC-PLANT|SRC-PAT-DUNNAGE|SRC-WIKI-RUST|SRC-ZERUST,,PRC-SEPARATE-PANELS|PRC-DRY-STORAGE

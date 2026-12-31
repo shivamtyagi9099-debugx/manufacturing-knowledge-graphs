@@ -1,0 +1,5 @@
+id,product,product_name,machine_id,rated_life_shots,shots_to_date,last_maintenance
+DIE-EB15-01,EB15,1.5 L aluminium engine block,DCM-01,120000,64200,2026-08-28
+DIE-EB15-02,EB15,1.5 L aluminium engine block,DCM-02,120000,41800,2026-09-12
+DIE-EB20-01,EB20,2.0 L aluminium engine block,DCM-03,100000,55300,2026-09-02
+DIE-EB20-02,EB20,2.0 L aluminium engine block,DCM-04,100000,96100,2026-07-30

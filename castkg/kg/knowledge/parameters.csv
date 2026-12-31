@@ -1,0 +1,16 @@
+id,name,aliases,unit,description,source_ids
+PAR-DIE-TEMP,Die temperature,die temp|die surface temperature|mould temperature|mold temperature,degC,"Temperature of the die surface. Measured with a hand-held probe, an in-die thermocouple or an infrared device.",SRC-HG-DT
+PAR-METAL-TEMP,Metal temperature,melt temperature|pouring temperature|injection temperature|superheat,degC,Temperature of the molten alloy delivered to the shot sleeve.,SRC-WIKI-CD
+PAR-FILL-TIME,Fill time (fast-shot plunger speed),fill time|plunger speed|fast shot speed|fast shot|injection speed,ms,"Time to fill the cavity, set by the fast-shot plunger speed.",SRC-HG-DT
+PAR-SLOW-SHOT,Slow-shot speed,slow shot|first stage speed|critical slow shot speed,m/s,"Plunger speed in the first stage, which pushes metal up the shot sleeve without trapping air.",SRC-HG-P1
+PAR-SLEEVE-FILL,Shot-sleeve fill percentage,sleeve fill|shot sleeve fill|fill percentage,%,How full the shot sleeve is after pouring. Below about 50% a wave forms in the sleeve.,SRC-HG-P1
+PAR-INTENS-PRESSURE,Intensification pressure,intensifier pressure|intensification|metal pressure|final pressure,psi,"Pressure applied to the metal at the end of the shot to feed shrinkage. Suggested minimum for aluminium: about 3,000 psi static and 8,000 psi intensified.",SRC-HG-P4
+PAR-CYCLE-TIME,Cycle time,cycle speed|dwell time,s,Time per casting cycle. A consistent cycle time is one of the most important factors for die temperature and defect control.,SRC-HG-DT
+PAR-DIE-SPRAY,Die spray amount,spray amount|spray time|die lubricant amount|release agent amount,s,Amount and duration of die lubricant spray. Short 2-3 second bursts aimed at the areas that need cooling are recommended.,SRC-HG-DT
+PAR-PLUNGER-LUBE,Plunger lubricant amount,plunger lubricant|plunger lubrication|tip lubricant,ml/shot,Amount of lubricant applied to the plunger tip and shot sleeve.,SRC-HG-P3
+PAR-VACUUM-LEVEL,Vacuum level,cavity vacuum|vacuum pressure,mbar,Absolute pressure in the die cavity during vacuum-assisted filling.,SRC-WIKI-DC
+PAR-CLAMP-FORCE,Clamping force,clamp force|tonnage|locking force,t,Force that holds the die halves closed during injection.,SRC-DYN
+PAR-GATE-VELOCITY,Gate velocity,gate speed|metal velocity at the gate,m/s,Speed of the metal through the gate. Suggested upper limit for aluminium: about 40 m/s (1600 ips).,SRC-HG-SOLD
+PAR-MELT-HYDROGEN,Melt hydrogen content,hydrogen content|gas content|hydrogen level,ml/100g,Amount of hydrogen dissolved in the aluminium melt.,SRC-WIKI-CD
+PAR-ALLOY-FE,Alloy iron and manganese content,iron content|Fe content|manganese content|Fe:Mn ratio,wt%,"Iron (and manganese) content of the aluminium alloy. For low-iron alloys, manganese is added, typically at an Fe:Mn ratio of about 1:1 in HPDC.",SRC-KOH21
+PAR-BISCUIT,Biscuit thickness,biscuit|biscuit size,mm,Thickness of the metal left in the shot sleeve at the end of the shot.,SRC-HG-P4

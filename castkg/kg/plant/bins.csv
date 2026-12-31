@@ -1,0 +1,19 @@
+id,warehouse,aisle,rack,level
+WH1-A-02,WH1 Maintenance stores,A,02,1
+WH1-A-04,WH1 Maintenance stores,A,04,2
+WH1-B-01,WH1 Maintenance stores,B,01,1
+WH1-B-02,WH1 Maintenance stores,B,02,1
+WH1-B-03,WH1 Maintenance stores,B,03,2
+WH1-B-04,WH1 Maintenance stores,B,04,2
+WH1-C-01,WH1 Maintenance stores,C,01,1
+WH1-C-02,WH1 Maintenance stores,C,02,1
+WH2-D-01,WH2 Tooling and melt stores,D,01,1
+WH2-D-02,WH2 Tooling and melt stores,D,02,1
+WH2-D-03,WH2 Tooling and melt stores,D,03,2
+WH2-E-01,WH2 Tooling and melt stores,E,01,1
+WH2-E-02,WH2 Tooling and melt stores,E,02,1
+WH2-F-01,WH2 Tooling and melt stores,F,01,1
+WH3-A-01,WH3 Body line stores,A,01,1
+WH3-A-02,WH3 Body line stores,A,02,1
+WH3-B-01,WH3 Body line stores,B,01,1
+WH3-B-02,WH3 Body line stores,B,02,2

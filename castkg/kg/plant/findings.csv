@@ -1,0 +1,95 @@
+inspection_id,defect_id,severity,zone
+INS-V-260901-01A,DEF-FLASH,minor,core pin area
+INS-X-260901-03A,DEF-GAS-POROSITY,major,oil gallery
+INS-V-260902-01A,DEF-FLASH,minor,core pin area
+INS-V-260902-04A,DEF-COLD-SHUT,major,oil gallery wall
+INS-V-260904-01A,DEF-BLISTER,major,deck face
+INS-V-260904-01A,DEF-FLASH,minor,parting line
+INS-X-260904-03A,DEF-GAS-POROSITY,major,oil gallery
+INS-X-260904-04A,DEF-SHRINK-POROSITY,major,main bearing bulkhead
+INS-V-260905-01A,DEF-FLASH,minor,parting line
+INS-V-260905-01B,DEF-FLASH,minor,parting line
+INS-V-260905-03A,DEF-BLISTER,major,bulkhead
+INS-V-260906-01A,DEF-COLD-SHUT,major,oil gallery wall
+INS-V-260906-03B,DEF-MISRUN,critical,rear flange
+INS-V-260907-01A,DEF-FLASH,minor,core pin area
+INS-V-260907-01B,DEF-FLASH,minor,core pin area
+INS-X-260910-03A,DEF-GAS-POROSITY,major,oil gallery
+INS-V-260910-03B,DEF-BLISTER,major,bulkhead
+INS-V-260911-01B,DEF-FLASH,minor,core pin area
+INS-V-260912-01B,DEF-FLASH,minor,parting line
+INS-V-260912-03A,DEF-BLISTER,major,deck face
+INS-V-260913-03B,DEF-COLD-SHUT,major,oil gallery wall
+INS-V-260914-01A,DEF-FLASH,minor,core pin area
+INS-V-260914-04B,DEF-SOLDERING,minor,cylinder 2 core pin
+INS-V-260915-02A,DEF-FLOW-MARKS,minor,deck face
+INS-V-260915-03B,DEF-BLISTER,major,bulkhead
+INS-V-260915-04A,DEF-SOLDERING,minor,core pin area
+INS-X-260916-03A,DEF-GAS-POROSITY,major,oil gallery
+INS-V-260916-03B,DEF-BLISTER,major,deck face
+INS-V-260916-04A,DEF-SOLDERING,minor,cylinder 2 core pin
+INS-X-260916-04A,DEF-SHRINK-POROSITY,major,main bearing bulkhead
+INS-V-260919-01B,DEF-FLASH,minor,core pin area
+INS-V-260919-02B,DEF-FLOW-MARKS,minor,deck face
+INS-X-260919-03A,DEF-GAS-POROSITY,major,oil gallery
+INS-V-260920-03B,DEF-FLASH,minor,core pin area
+INS-V-260920-04B,DEF-SOLDERING,minor,core pin area
+INS-V-260921-02A,DEF-MISRUN,critical,rib tip
+INS-X-260922-03A,DEF-GAS-POROSITY,major,main bearing bulkhead
+INS-X-260922-03A,DEF-SHRINK-POROSITY,major,main bearing bulkhead
+INS-V-260924-01A,DEF-COLD-SHUT,major,front cover face
+INS-V-260924-01A,DEF-HOT-TEAR,critical,bulkhead fillet
+INS-X-260925-03A,DEF-GAS-POROSITY,major,main bearing bulkhead
+INS-X-260925-03A,DEF-SHRINK-POROSITY,major,main bearing bulkhead
+INS-X-260925-04A,DEF-GAS-POROSITY,major,main bearing bulkhead
+INS-V-260925-04B,DEF-FLOW-MARKS,minor,side wall
+INS-V-260927-03A,DEF-COLD-SHUT,major,oil gallery wall
+INS-V-260928-03A,DEF-COLD-SHUT,major,front cover face
+INS-V-260928-04A,DEF-HEAT-CHECK,minor,deck face
+INS-V-260930-03A,DEF-BLISTER,major,bulkhead
+INS-X-261001-03A,DEF-GAS-POROSITY,major,main bearing bulkhead
+INS-X-261001-03A,DEF-SHRINK-POROSITY,major,main bearing bulkhead
+INS-V-261001-04A,DEF-HEAT-CHECK,major,deck face
+INS-V-261002-04B,DEF-BLISTER,major,bulkhead
+INS-V-261003-04A,DEF-HEAT-CHECK,major,deck face
+INS-X-261004-03A,DEF-GAS-POROSITY,major,oil gallery
+INS-X-261004-04A,DEF-SHRINK-POROSITY,major,main bearing bulkhead
+INS-V-261004-04B,DEF-SOLDERING,minor,cylinder 2 core pin
+INS-V-261005-02A,DEF-COLD-SHUT,major,oil gallery wall
+INS-V-261005-04B,DEF-HEAT-CHECK,major,deck face
+INS-V-261007-02A,DEF-FLOW-MARKS,minor,side wall
+INS-X-261007-03A,DEF-GAS-POROSITY,major,main bearing bulkhead
+INS-X-261007-03A,DEF-SHRINK-POROSITY,major,main bearing bulkhead
+INS-V-261007-04A,DEF-HEAT-CHECK,major,deck face
+INS-X-261007-04A,DEF-GAS-POROSITY,major,main bearing bulkhead
+INS-V-261008-01B,DEF-FLOW-MARKS,minor,side wall
+INS-V-261008-03A,DEF-BLISTER,major,deck face
+INS-V-261008-03B,DEF-BLISTER,major,bulkhead
+INS-V-261008-04B,DEF-HEAT-CHECK,major,deck face
+INS-V-261009-02B,DEF-COLD-SHUT,major,front cover face
+INS-V-261009-03B,DEF-BLISTER,major,bulkhead
+INS-V-261010-02A,DEF-COLD-SHUT,major,oil gallery wall
+INS-V-261010-02B,DEF-COLD-SHUT,major,front cover face
+INS-V-261010-03A,DEF-FLASH,minor,core pin area
+INS-X-261010-03A,DEF-GAS-POROSITY,major,main bearing bulkhead
+INS-X-261010-04A,DEF-SHRINK-POROSITY,major,main bearing bulkhead
+INS-V-261010-04B,DEF-COLD-SHUT,major,front cover face
+INS-V-261011-02B,DEF-FLOW-MARKS,minor,side wall
+INS-V-261011-02B,DEF-COLD-SHUT,major,oil gallery wall
+INS-V-261011-04A,DEF-HEAT-CHECK,major,deck face
+INS-V-261011-04B,DEF-HEAT-CHECK,major,deck face
+INS-V-261012-02A,DEF-FLOW-MARKS,minor,deck face
+INS-V-261012-02A,DEF-COLD-SHUT,major,front cover face
+INS-V-261012-02B,DEF-FLOW-MARKS,minor,side wall
+INS-V-261012-03A,DEF-BLISTER,major,deck face
+INS-V-261012-03B,DEF-BLISTER,major,deck face
+INS-V-261013-02B,DEF-COLD-SHUT,major,oil gallery wall
+INS-X-261013-03A,DEF-GAS-POROSITY,major,main bearing bulkhead
+INS-V-261014-01A,DEF-COLD-SHUT,major,front cover face
+INS-V-261014-04B,DEF-HEAT-CHECK,major,deck face
+INS-V-261015-02A,DEF-FLOW-MARKS,minor,deck face
+INS-V-261015-02A,DEF-COLD-SHUT,major,front cover face
+INS-V-261015-02B,DEF-FLOW-MARKS,minor,deck face
+INS-V-261015-02B,DEF-COLD-SHUT,major,front cover face
+INS-V-261015-04A,DEF-HEAT-CHECK,major,deck face
+INS-V-261015-04B,DEF-HEAT-CHECK,major,deck face

@@ -1,0 +1,11 @@
+id,file,caption,width,height,procedure_id,sop_id,licence
+IMG-SOP-01,sop/SOP-01.png,SOP-01 Die temperature measurement (SOP diagram),760,556,PRC-MEASURE-DIE-TEMP,SOP-01,Project data (simulated)
+IMG-SOP-02,sop/SOP-02.png,SOP-02 TCU check and die heating (SOP diagram),760,556,PRC-RAISE-DIE-TEMP-TCU,SOP-02,Project data (simulated)
+IMG-SOP-03,sop/SOP-03.png,SOP-03 Die spray set-up (SOP diagram),760,556,PRC-REDUCE-DIE-SPRAY,SOP-03,Project data (simulated)
+IMG-SOP-04,sop/SOP-04.png,SOP-04 Shot profile set-up (SOP diagram),760,556,PRC-SET-SHOT-PROFILE,SOP-04,Project data (simulated)
+IMG-SOP-05,sop/SOP-05.png,SOP-05 Vacuum system check (SOP diagram),760,556,PRC-CHECK-VACUUM,SOP-05,Project data (simulated)
+IMG-SOP-06,sop/SOP-06.png,SOP-06 Melt degassing (SOP diagram),760,556,PRC-DEGAS-MELT,SOP-06,Project data (simulated)
+IMG-SOP-07,sop/SOP-07.png,SOP-07 Intensification and biscuit check (SOP diagram),760,556,PRC-CHECK-INTENSIFICATION,SOP-07,Project data (simulated)
+IMG-SOP-08,sop/SOP-08.png,SOP-08 Die maintenance (heat checking and wear) (SOP diagram),760,556,PRC-DIE-MAINTENANCE,SOP-08,Project data (simulated)
+IMG-SOP-09,sop/SOP-09.png,SOP-09 Clamp force and parting line check (SOP diagram),760,556,PRC-CHECK-CLAMP,SOP-09,Project data (simulated)
+IMG-SOP-10,sop/SOP-10.png,SOP-10 Leak test and impregnation routing (SOP diagram),760,556,PRC-VACUUM-IMPREGNATE,SOP-10,Project data (simulated)

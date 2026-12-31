@@ -1,0 +1,125 @@
+# Fixed question set for comparing Vector RAG, KG-RAG and GraphRAG.
+#
+# gold: facts a correct answer needs. A gold item matches when its text (case-insensitive)
+#       appears in the retrieved context (context_recall) or in the answer (answer_recall).
+#       "A|B" means A or B is accepted.
+# category:
+#   single_hop  - one fact, found in one place (text or graph)
+#   multi_hop   - needs a chain of relationships (defect -> cause -> procedure -> part -> bin)
+#   plant_join  - joins domain knowledge with (simulated) plant records
+#   aggregation - needs counting/grouping over records
+#   explanation - needs the "why" that is written in the documents
+# Numbers come from the simulated plant data (kg/plant/*.csv).
+
+questions:
+  - id: Q01
+    category: single_hop
+    question: What causes cold shuts in die casting?
+    gold: ["Low die temperature|cold die", "metal temperature", "venting", "lubricant|die spray", "dirty metal"]
+
+  - id: Q02
+    category: single_hop
+    question: How can gas porosity in an engine block be detected?
+    gold: ["X-ray|radiograph", "CT|computed tomography", "ultrasonic", "leak test|pressure leak|pressure tight", "sectioning|section|magnified|magnification"]
+
+  - id: Q03
+    category: single_hop
+    question: What is heat checking?
+    gold: ["thermal fatigue", "die surface|surface cracks|cracking of the die", "temperature change|every cycle|cycles|thermal cycling"]
+
+  - id: Q04
+    category: single_hop
+    question: How do you tell gas porosity from shrinkage porosity?
+    gold: ["round", "smooth", "jagged|irregular|rough"]
+
+  - id: Q05
+    category: multi_hop
+    question: Which spare parts are needed for the procedures that fix the causes of blisters, and where are they stored?
+    gold: ["SP-110|plunger tip", "SP-108|nozzle set", "SP-113|vacuum shut-off valve", "SP-115|chill vent", "WH1-C-02", "WH1-B-01"]
+
+  - id: Q06
+    category: multi_hop
+    question: Which process parameters should be checked when both cold shuts and flow marks appear?
+    gold: ["die temperature", "die spray|lubricant"]
+
+  - id: Q07
+    category: multi_hop
+    question: Which defects can be caused by excessive die lubricant (die spray), and how is that corrected?
+    gold: ["gas porosity", "blister", "cold shut", "misrun", "flow marks", "reduce die spray|short targeted bursts|2-3 second"]
+
+  - id: Q08
+    category: multi_hop
+    question: Which sources support the claim that low-iron aluminium alloys cause die soldering?
+    gold: ["SRC-WIKI-DC|Wikipedia", "SRC-KOH21|Kohlhepp"]
+
+  - id: Q09
+    category: plant_join
+    question: DCM-02 is producing cold shuts. What is the likely cause, what should the technician do, and are the needed spare parts in stock? Which bin?
+    gold: ["low die temperature|die temperature", "thermal control unit|TCU", "degraded|cannot reach", "SP-101|heater element",
+           "WH1-B-03", "qty_on_hand: 0|0 in stock|out of stock|not in stock|zero|no stock|none in stock"]
+
+  - id: Q10
+    category: plant_join
+    question: Which machine had the most gas porosity findings in October 2026, and does it have a vacuum system?
+    gold: ["DCM-03", "findings: 5|5 findings|5 gas porosity|five", "LACKS|lacks|no vacuum|not have a vacuum|without vacuum|does not have"]
+
+  - id: Q11
+    category: plant_join
+    question: Which spare parts needed to fix the causes of cold shuts are below their reorder level?
+    gold: ["SP-101|TCU heater element", "SP-107|water flow regulator", "reorder"]
+
+  - id: Q12
+    category: plant_join
+    question: What is the condition of die DIE-EB20-02, and which defects were found on castings from it in October 2026?
+    gold: ["96100|96,100|96%|96 %", "100000|100,000|rated life|rated_life_shots", "heat check|heat-check", "findings: 10|10 heat|10 findings|10 times|ten"]
+
+  - id: Q13
+    category: plant_join
+    question: What does image IMG-V-261015-04B-1 show, where is the defect, which machine made the casting, and what should be done?
+    gold: ["heat check|heat-check", "339|bbox|bounding box", "DCM-04", "die maintenance|insert|inserts|die steel"]
+
+  - id: Q14
+    category: plant_join
+    question: Which corrective procedures for gas porosity cannot be carried out on DCM-03 because the machine lacks the equipment?
+    gold: ["check the vacuum system|vacuum system check", "not installed|LACKS|lacks|no vacuum|does not have", "DCM-03"]
+
+  - id: Q15
+    category: aggregation
+    question: Which defect type was found most often across the plant in September 2026?
+    gold: ["flash", "findings: 12|12 findings|12 times|12 flash|twelve"]
+
+  - id: Q16
+    category: aggregation
+    question: How many castings from DCM-02 were scrapped in October 2026, and which defect caused it?
+    gold: ["scrap: 9|9 castings|9 scrap|nine|9 were", "cold shut"]
+
+  - id: Q17
+    category: explanation
+    question: Why does too much plunger lubricant cause porosity?
+    gold: ["gas", "worn|dragging", "largest single source|largest source"]
+
+  - id: Q18
+    category: explanation
+    question: What happens to the die surface during spraying that leads to heat checking?
+    gold: ["tensile", "evaporates|evaporation|cools the surface very fast|rapid cooling|cools very fast"]
+
+  - id: Q19
+    category: multi_hop
+    question: What should be done when flash appears at the parting line, and which SOP covers it?
+    gold: ["clamp|tonnage", "SOP-09", "parting line"]
+
+  - id: Q20
+    category: multi_hop
+    question: Which spare parts does melt degassing need, and where are they stored?
+    gold: ["SP-121|degassing rotor", "SP-122|rotor shaft", "WH2-E-01"]
+
+  - id: Q21
+    category: plant_join
+    question: PL-01 is producing scratched panels. What is the likely cause, what should the technician do, and are the needed spare parts in stock? Which bin?
+    gold: ["galling|build-up", "stamping die", "degraded", "SP-135|polishing stone", "WH3-B-01"]
+
+  - id: Q22
+    category: multi_hop
+    question: How is a rusted body panel reworked, which spare parts does the rework need, and are they in stock?
+    gold: ["sound metal|down to the metal", "SP-132|corrosion-removal", "SP-133|coating kit", "SP-134|replacement outer panel",
+           "out of stock|OUT OF STOCK|qty_on_hand: 0|0 on hand"]

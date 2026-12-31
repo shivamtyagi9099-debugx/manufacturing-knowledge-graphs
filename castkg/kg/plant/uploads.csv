@@ -1,0 +1,4 @@
+id,file,caption,width,height,licence,machine_id,inspection_id,defect_id,x1,y1,x2,y2,annotated_by,annotated_on
+IMG-PC-SCRATCH,uploads/IMG-PC-SCRATCH.jpg,PanelCheck example photo: scratch on a car body panel (Humans in the Loop Car Parts and Car Damages dataset),225,225,"CC0 1.0 (Humans in the Loop dataset, via PanelCheck)",,,DEF-SCRATCH,,,,,Shivam Tyagi (PanelCheck class label),
+IMG-PC-DENT,uploads/IMG-PC-DENT.jpg,PanelCheck example photo: dent in the front wing of a car (Humans in the Loop Car Parts and Car Damages dataset),308,308,"CC0 1.0 (Humans in the Loop dataset, via PanelCheck)",,,DEF-DENT,,,,,Shivam Tyagi (PanelCheck class label),
+IMG-PC-RUST,uploads/IMG-PC-RUST.jpg,"PanelCheck example photo: rust on the body of an old car (Wikimedia Commons, photo by Throwawayacc222)",800,514,"CC0 1.0 (Wikimedia Commons, via PanelCheck)",,,DEF-RUST,,,,,Shivam Tyagi (PanelCheck class label),

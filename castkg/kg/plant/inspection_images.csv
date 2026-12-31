@@ -1,0 +1,95 @@
+id,kind,file,caption,width,height,synthetic,licence,inspection_id
+IMG-V-260901-01A-1,inspection_camera,inspection/IMG-V-260901-01A-1.jpg,"Flash on core pin area, DCM-01, 2026-09-01 (synthetic image)",640,480,true,Project data (simulated),INS-V-260901-01A
+IMG-X-260901-03A-1,inspection_xray,inspection/IMG-X-260901-03A-1.jpg,"Gas porosity on oil gallery, DCM-03, 2026-09-01 (synthetic image)",640,480,true,Project data (simulated),INS-X-260901-03A
+IMG-V-260902-01A-1,inspection_camera,inspection/IMG-V-260902-01A-1.jpg,"Flash on core pin area, DCM-01, 2026-09-02 (synthetic image)",640,480,true,Project data (simulated),INS-V-260902-01A
+IMG-V-260902-04A-1,inspection_camera,inspection/IMG-V-260902-04A-1.jpg,"Cold shut on oil gallery wall, DCM-04, 2026-09-02 (synthetic image)",640,480,true,Project data (simulated),INS-V-260902-04A
+IMG-V-260904-01A-1,inspection_camera,inspection/IMG-V-260904-01A-1.jpg,"Blister on deck face, DCM-01, 2026-09-04 (synthetic image)",640,480,true,Project data (simulated),INS-V-260904-01A
+IMG-V-260904-01A-2,inspection_camera,inspection/IMG-V-260904-01A-2.jpg,"Flash on parting line, DCM-01, 2026-09-04 (synthetic image)",640,480,true,Project data (simulated),INS-V-260904-01A
+IMG-X-260904-03A-1,inspection_xray,inspection/IMG-X-260904-03A-1.jpg,"Gas porosity on oil gallery, DCM-03, 2026-09-04 (synthetic image)",640,480,true,Project data (simulated),INS-X-260904-03A
+IMG-X-260904-04A-1,inspection_xray,inspection/IMG-X-260904-04A-1.jpg,"Shrinkage porosity on main bearing bulkhead, DCM-04, 2026-09-04 (synthetic image)",640,480,true,Project data (simulated),INS-X-260904-04A
+IMG-V-260905-01A-1,inspection_camera,inspection/IMG-V-260905-01A-1.jpg,"Flash on parting line, DCM-01, 2026-09-05 (synthetic image)",640,480,true,Project data (simulated),INS-V-260905-01A
+IMG-V-260905-01B-1,inspection_camera,inspection/IMG-V-260905-01B-1.jpg,"Flash on parting line, DCM-01, 2026-09-05 (synthetic image)",640,480,true,Project data (simulated),INS-V-260905-01B
+IMG-V-260905-03A-1,inspection_camera,inspection/IMG-V-260905-03A-1.jpg,"Blister on bulkhead, DCM-03, 2026-09-05 (synthetic image)",640,480,true,Project data (simulated),INS-V-260905-03A
+IMG-V-260906-01A-1,inspection_camera,inspection/IMG-V-260906-01A-1.jpg,"Cold shut on oil gallery wall, DCM-01, 2026-09-06 (synthetic image)",640,480,true,Project data (simulated),INS-V-260906-01A
+IMG-V-260906-03B-1,inspection_camera,inspection/IMG-V-260906-03B-1.jpg,"Misrun on rear flange, DCM-03, 2026-09-06 (synthetic image)",640,480,true,Project data (simulated),INS-V-260906-03B
+IMG-V-260907-01A-1,inspection_camera,inspection/IMG-V-260907-01A-1.jpg,"Flash on core pin area, DCM-01, 2026-09-07 (synthetic image)",640,480,true,Project data (simulated),INS-V-260907-01A
+IMG-V-260907-01B-1,inspection_camera,inspection/IMG-V-260907-01B-1.jpg,"Flash on core pin area, DCM-01, 2026-09-07 (synthetic image)",640,480,true,Project data (simulated),INS-V-260907-01B
+IMG-X-260910-03A-1,inspection_xray,inspection/IMG-X-260910-03A-1.jpg,"Gas porosity on oil gallery, DCM-03, 2026-09-10 (synthetic image)",640,480,true,Project data (simulated),INS-X-260910-03A
+IMG-V-260910-03B-1,inspection_camera,inspection/IMG-V-260910-03B-1.jpg,"Blister on bulkhead, DCM-03, 2026-09-10 (synthetic image)",640,480,true,Project data (simulated),INS-V-260910-03B
+IMG-V-260911-01B-1,inspection_camera,inspection/IMG-V-260911-01B-1.jpg,"Flash on core pin area, DCM-01, 2026-09-11 (synthetic image)",640,480,true,Project data (simulated),INS-V-260911-01B
+IMG-V-260912-01B-1,inspection_camera,inspection/IMG-V-260912-01B-1.jpg,"Flash on parting line, DCM-01, 2026-09-12 (synthetic image)",640,480,true,Project data (simulated),INS-V-260912-01B
+IMG-V-260912-03A-1,inspection_camera,inspection/IMG-V-260912-03A-1.jpg,"Blister on deck face, DCM-03, 2026-09-12 (synthetic image)",640,480,true,Project data (simulated),INS-V-260912-03A
+IMG-V-260913-03B-1,inspection_camera,inspection/IMG-V-260913-03B-1.jpg,"Cold shut on oil gallery wall, DCM-03, 2026-09-13 (synthetic image)",640,480,true,Project data (simulated),INS-V-260913-03B
+IMG-V-260914-01A-1,inspection_camera,inspection/IMG-V-260914-01A-1.jpg,"Flash on core pin area, DCM-01, 2026-09-14 (synthetic image)",640,480,true,Project data (simulated),INS-V-260914-01A
+IMG-V-260914-04B-1,inspection_camera,inspection/IMG-V-260914-04B-1.jpg,"Soldering on cylinder 2 core pin, DCM-04, 2026-09-14 (synthetic image)",640,480,true,Project data (simulated),INS-V-260914-04B
+IMG-V-260915-02A-1,inspection_camera,inspection/IMG-V-260915-02A-1.jpg,"Flow marks on deck face, DCM-02, 2026-09-15 (synthetic image)",640,480,true,Project data (simulated),INS-V-260915-02A
+IMG-V-260915-03B-1,inspection_camera,inspection/IMG-V-260915-03B-1.jpg,"Blister on bulkhead, DCM-03, 2026-09-15 (synthetic image)",640,480,true,Project data (simulated),INS-V-260915-03B
+IMG-V-260915-04A-1,inspection_camera,inspection/IMG-V-260915-04A-1.jpg,"Soldering on core pin area, DCM-04, 2026-09-15 (synthetic image)",640,480,true,Project data (simulated),INS-V-260915-04A
+IMG-X-260916-03A-1,inspection_xray,inspection/IMG-X-260916-03A-1.jpg,"Gas porosity on oil gallery, DCM-03, 2026-09-16 (synthetic image)",640,480,true,Project data (simulated),INS-X-260916-03A
+IMG-V-260916-03B-1,inspection_camera,inspection/IMG-V-260916-03B-1.jpg,"Blister on deck face, DCM-03, 2026-09-16 (synthetic image)",640,480,true,Project data (simulated),INS-V-260916-03B
+IMG-V-260916-04A-1,inspection_camera,inspection/IMG-V-260916-04A-1.jpg,"Soldering on cylinder 2 core pin, DCM-04, 2026-09-16 (synthetic image)",640,480,true,Project data (simulated),INS-V-260916-04A
+IMG-X-260916-04A-1,inspection_xray,inspection/IMG-X-260916-04A-1.jpg,"Shrinkage porosity on main bearing bulkhead, DCM-04, 2026-09-16 (synthetic image)",640,480,true,Project data (simulated),INS-X-260916-04A
+IMG-V-260919-01B-1,inspection_camera,inspection/IMG-V-260919-01B-1.jpg,"Flash on core pin area, DCM-01, 2026-09-19 (synthetic image)",640,480,true,Project data (simulated),INS-V-260919-01B
+IMG-V-260919-02B-1,inspection_camera,inspection/IMG-V-260919-02B-1.jpg,"Flow marks on deck face, DCM-02, 2026-09-19 (synthetic image)",640,480,true,Project data (simulated),INS-V-260919-02B
+IMG-X-260919-03A-1,inspection_xray,inspection/IMG-X-260919-03A-1.jpg,"Gas porosity on oil gallery, DCM-03, 2026-09-19 (synthetic image)",640,480,true,Project data (simulated),INS-X-260919-03A
+IMG-V-260920-03B-1,inspection_camera,inspection/IMG-V-260920-03B-1.jpg,"Flash on core pin area, DCM-03, 2026-09-20 (synthetic image)",640,480,true,Project data (simulated),INS-V-260920-03B
+IMG-V-260920-04B-1,inspection_camera,inspection/IMG-V-260920-04B-1.jpg,"Soldering on core pin area, DCM-04, 2026-09-20 (synthetic image)",640,480,true,Project data (simulated),INS-V-260920-04B
+IMG-V-260921-02A-1,inspection_camera,inspection/IMG-V-260921-02A-1.jpg,"Misrun on rib tip, DCM-02, 2026-09-21 (synthetic image)",640,480,true,Project data (simulated),INS-V-260921-02A
+IMG-X-260922-03A-1,inspection_xray,inspection/IMG-X-260922-03A-1.jpg,"Gas porosity on main bearing bulkhead, DCM-03, 2026-09-22 (synthetic image)",640,480,true,Project data (simulated),INS-X-260922-03A
+IMG-X-260922-03A-2,inspection_xray,inspection/IMG-X-260922-03A-2.jpg,"Shrinkage porosity on main bearing bulkhead, DCM-03, 2026-09-22 (synthetic image)",640,480,true,Project data (simulated),INS-X-260922-03A
+IMG-V-260924-01A-1,inspection_camera,inspection/IMG-V-260924-01A-1.jpg,"Cold shut on front cover face, DCM-01, 2026-09-24 (synthetic image)",640,480,true,Project data (simulated),INS-V-260924-01A
+IMG-V-260924-01A-2,inspection_camera,inspection/IMG-V-260924-01A-2.jpg,"Hot tear on bulkhead fillet, DCM-01, 2026-09-24 (synthetic image)",640,480,true,Project data (simulated),INS-V-260924-01A
+IMG-X-260925-03A-1,inspection_xray,inspection/IMG-X-260925-03A-1.jpg,"Gas porosity on main bearing bulkhead, DCM-03, 2026-09-25 (synthetic image)",640,480,true,Project data (simulated),INS-X-260925-03A
+IMG-X-260925-03A-2,inspection_xray,inspection/IMG-X-260925-03A-2.jpg,"Shrinkage porosity on main bearing bulkhead, DCM-03, 2026-09-25 (synthetic image)",640,480,true,Project data (simulated),INS-X-260925-03A
+IMG-X-260925-04A-1,inspection_xray,inspection/IMG-X-260925-04A-1.jpg,"Gas porosity on main bearing bulkhead, DCM-04, 2026-09-25 (synthetic image)",640,480,true,Project data (simulated),INS-X-260925-04A
+IMG-V-260925-04B-1,inspection_camera,inspection/IMG-V-260925-04B-1.jpg,"Flow marks on side wall, DCM-04, 2026-09-25 (synthetic image)",640,480,true,Project data (simulated),INS-V-260925-04B
+IMG-V-260927-03A-1,inspection_camera,inspection/IMG-V-260927-03A-1.jpg,"Cold shut on oil gallery wall, DCM-03, 2026-09-27 (synthetic image)",640,480,true,Project data (simulated),INS-V-260927-03A
+IMG-V-260928-03A-1,inspection_camera,inspection/IMG-V-260928-03A-1.jpg,"Cold shut on front cover face, DCM-03, 2026-09-28 (synthetic image)",640,480,true,Project data (simulated),INS-V-260928-03A
+IMG-V-260928-04A-1,inspection_camera,inspection/IMG-V-260928-04A-1.jpg,"Heat check marks on deck face, DCM-04, 2026-09-28 (synthetic image)",640,480,true,Project data (simulated),INS-V-260928-04A
+IMG-V-260930-03A-1,inspection_camera,inspection/IMG-V-260930-03A-1.jpg,"Blister on bulkhead, DCM-03, 2026-09-30 (synthetic image)",640,480,true,Project data (simulated),INS-V-260930-03A
+IMG-X-261001-03A-1,inspection_xray,inspection/IMG-X-261001-03A-1.jpg,"Gas porosity on main bearing bulkhead, DCM-03, 2026-10-01 (synthetic image)",640,480,true,Project data (simulated),INS-X-261001-03A
+IMG-X-261001-03A-2,inspection_xray,inspection/IMG-X-261001-03A-2.jpg,"Shrinkage porosity on main bearing bulkhead, DCM-03, 2026-10-01 (synthetic image)",640,480,true,Project data (simulated),INS-X-261001-03A
+IMG-V-261001-04A-1,inspection_camera,inspection/IMG-V-261001-04A-1.jpg,"Heat check marks on deck face, DCM-04, 2026-10-01 (synthetic image)",640,480,true,Project data (simulated),INS-V-261001-04A
+IMG-V-261002-04B-1,inspection_camera,inspection/IMG-V-261002-04B-1.jpg,"Blister on bulkhead, DCM-04, 2026-10-02 (synthetic image)",640,480,true,Project data (simulated),INS-V-261002-04B
+IMG-V-261003-04A-1,inspection_camera,inspection/IMG-V-261003-04A-1.jpg,"Heat check marks on deck face, DCM-04, 2026-10-03 (synthetic image)",640,480,true,Project data (simulated),INS-V-261003-04A
+IMG-X-261004-03A-1,inspection_xray,inspection/IMG-X-261004-03A-1.jpg,"Gas porosity on oil gallery, DCM-03, 2026-10-04 (synthetic image)",640,480,true,Project data (simulated),INS-X-261004-03A
+IMG-X-261004-04A-1,inspection_xray,inspection/IMG-X-261004-04A-1.jpg,"Shrinkage porosity on main bearing bulkhead, DCM-04, 2026-10-04 (synthetic image)",640,480,true,Project data (simulated),INS-X-261004-04A
+IMG-V-261004-04B-1,inspection_camera,inspection/IMG-V-261004-04B-1.jpg,"Soldering on cylinder 2 core pin, DCM-04, 2026-10-04 (synthetic image)",640,480,true,Project data (simulated),INS-V-261004-04B
+IMG-V-261005-02A-1,inspection_camera,inspection/IMG-V-261005-02A-1.jpg,"Cold shut on oil gallery wall, DCM-02, 2026-10-05 (synthetic image)",640,480,true,Project data (simulated),INS-V-261005-02A
+IMG-V-261005-04B-1,inspection_camera,inspection/IMG-V-261005-04B-1.jpg,"Heat check marks on deck face, DCM-04, 2026-10-05 (synthetic image)",640,480,true,Project data (simulated),INS-V-261005-04B
+IMG-V-261007-02A-1,inspection_camera,inspection/IMG-V-261007-02A-1.jpg,"Flow marks on side wall, DCM-02, 2026-10-07 (synthetic image)",640,480,true,Project data (simulated),INS-V-261007-02A
+IMG-X-261007-03A-1,inspection_xray,inspection/IMG-X-261007-03A-1.jpg,"Gas porosity on main bearing bulkhead, DCM-03, 2026-10-07 (synthetic image)",640,480,true,Project data (simulated),INS-X-261007-03A
+IMG-X-261007-03A-2,inspection_xray,inspection/IMG-X-261007-03A-2.jpg,"Shrinkage porosity on main bearing bulkhead, DCM-03, 2026-10-07 (synthetic image)",640,480,true,Project data (simulated),INS-X-261007-03A
+IMG-V-261007-04A-1,inspection_camera,inspection/IMG-V-261007-04A-1.jpg,"Heat check marks on deck face, DCM-04, 2026-10-07 (synthetic image)",640,480,true,Project data (simulated),INS-V-261007-04A
+IMG-X-261007-04A-1,inspection_xray,inspection/IMG-X-261007-04A-1.jpg,"Gas porosity on main bearing bulkhead, DCM-04, 2026-10-07 (synthetic image)",640,480,true,Project data (simulated),INS-X-261007-04A
+IMG-V-261008-01B-1,inspection_camera,inspection/IMG-V-261008-01B-1.jpg,"Flow marks on side wall, DCM-01, 2026-10-08 (synthetic image)",640,480,true,Project data (simulated),INS-V-261008-01B
+IMG-V-261008-03A-1,inspection_camera,inspection/IMG-V-261008-03A-1.jpg,"Blister on deck face, DCM-03, 2026-10-08 (synthetic image)",640,480,true,Project data (simulated),INS-V-261008-03A
+IMG-V-261008-03B-1,inspection_camera,inspection/IMG-V-261008-03B-1.jpg,"Blister on bulkhead, DCM-03, 2026-10-08 (synthetic image)",640,480,true,Project data (simulated),INS-V-261008-03B
+IMG-V-261008-04B-1,inspection_camera,inspection/IMG-V-261008-04B-1.jpg,"Heat check marks on deck face, DCM-04, 2026-10-08 (synthetic image)",640,480,true,Project data (simulated),INS-V-261008-04B
+IMG-V-261009-02B-1,inspection_camera,inspection/IMG-V-261009-02B-1.jpg,"Cold shut on front cover face, DCM-02, 2026-10-09 (synthetic image)",640,480,true,Project data (simulated),INS-V-261009-02B
+IMG-V-261009-03B-1,inspection_camera,inspection/IMG-V-261009-03B-1.jpg,"Blister on bulkhead, DCM-03, 2026-10-09 (synthetic image)",640,480,true,Project data (simulated),INS-V-261009-03B
+IMG-V-261010-02A-1,inspection_camera,inspection/IMG-V-261010-02A-1.jpg,"Cold shut on oil gallery wall, DCM-02, 2026-10-10 (synthetic image)",640,480,true,Project data (simulated),INS-V-261010-02A
+IMG-V-261010-02B-1,inspection_camera,inspection/IMG-V-261010-02B-1.jpg,"Cold shut on front cover face, DCM-02, 2026-10-10 (synthetic image)",640,480,true,Project data (simulated),INS-V-261010-02B
+IMG-V-261010-03A-1,inspection_camera,inspection/IMG-V-261010-03A-1.jpg,"Flash on core pin area, DCM-03, 2026-10-10 (synthetic image)",640,480,true,Project data (simulated),INS-V-261010-03A
+IMG-X-261010-03A-1,inspection_xray,inspection/IMG-X-261010-03A-1.jpg,"Gas porosity on main bearing bulkhead, DCM-03, 2026-10-10 (synthetic image)",640,480,true,Project data (simulated),INS-X-261010-03A
+IMG-X-261010-04A-1,inspection_xray,inspection/IMG-X-261010-04A-1.jpg,"Shrinkage porosity on main bearing bulkhead, DCM-04, 2026-10-10 (synthetic image)",640,480,true,Project data (simulated),INS-X-261010-04A
+IMG-V-261010-04B-1,inspection_camera,inspection/IMG-V-261010-04B-1.jpg,"Cold shut on front cover face, DCM-04, 2026-10-10 (synthetic image)",640,480,true,Project data (simulated),INS-V-261010-04B
+IMG-V-261011-02B-1,inspection_camera,inspection/IMG-V-261011-02B-1.jpg,"Flow marks on side wall, DCM-02, 2026-10-11 (synthetic image)",640,480,true,Project data (simulated),INS-V-261011-02B
+IMG-V-261011-02B-2,inspection_camera,inspection/IMG-V-261011-02B-2.jpg,"Cold shut on oil gallery wall, DCM-02, 2026-10-11 (synthetic image)",640,480,true,Project data (simulated),INS-V-261011-02B
+IMG-V-261011-04A-1,inspection_camera,inspection/IMG-V-261011-04A-1.jpg,"Heat check marks on deck face, DCM-04, 2026-10-11 (synthetic image)",640,480,true,Project data (simulated),INS-V-261011-04A
+IMG-V-261011-04B-1,inspection_camera,inspection/IMG-V-261011-04B-1.jpg,"Heat check marks on deck face, DCM-04, 2026-10-11 (synthetic image)",640,480,true,Project data (simulated),INS-V-261011-04B
+IMG-V-261012-02A-1,inspection_camera,inspection/IMG-V-261012-02A-1.jpg,"Flow marks on deck face, DCM-02, 2026-10-12 (synthetic image)",640,480,true,Project data (simulated),INS-V-261012-02A
+IMG-V-261012-02A-2,inspection_camera,inspection/IMG-V-261012-02A-2.jpg,"Cold shut on front cover face, DCM-02, 2026-10-12 (synthetic image)",640,480,true,Project data (simulated),INS-V-261012-02A
+IMG-V-261012-02B-1,inspection_camera,inspection/IMG-V-261012-02B-1.jpg,"Flow marks on side wall, DCM-02, 2026-10-12 (synthetic image)",640,480,true,Project data (simulated),INS-V-261012-02B
+IMG-V-261012-03A-1,inspection_camera,inspection/IMG-V-261012-03A-1.jpg,"Blister on deck face, DCM-03, 2026-10-12 (synthetic image)",640,480,true,Project data (simulated),INS-V-261012-03A
+IMG-V-261012-03B-1,inspection_camera,inspection/IMG-V-261012-03B-1.jpg,"Blister on deck face, DCM-03, 2026-10-12 (synthetic image)",640,480,true,Project data (simulated),INS-V-261012-03B
+IMG-V-261013-02B-1,inspection_camera,inspection/IMG-V-261013-02B-1.jpg,"Cold shut on oil gallery wall, DCM-02, 2026-10-13 (synthetic image)",640,480,true,Project data (simulated),INS-V-261013-02B
+IMG-X-261013-03A-1,inspection_xray,inspection/IMG-X-261013-03A-1.jpg,"Gas porosity on main bearing bulkhead, DCM-03, 2026-10-13 (synthetic image)",640,480,true,Project data (simulated),INS-X-261013-03A
+IMG-V-261014-01A-1,inspection_camera,inspection/IMG-V-261014-01A-1.jpg,"Cold shut on front cover face, DCM-01, 2026-10-14 (synthetic image)",640,480,true,Project data (simulated),INS-V-261014-01A
+IMG-V-261014-04B-1,inspection_camera,inspection/IMG-V-261014-04B-1.jpg,"Heat check marks on deck face, DCM-04, 2026-10-14 (synthetic image)",640,480,true,Project data (simulated),INS-V-261014-04B
+IMG-V-261015-02A-1,inspection_camera,inspection/IMG-V-261015-02A-1.jpg,"Flow marks on deck face, DCM-02, 2026-10-15 (synthetic image)",640,480,true,Project data (simulated),INS-V-261015-02A
+IMG-V-261015-02A-2,inspection_camera,inspection/IMG-V-261015-02A-2.jpg,"Cold shut on front cover face, DCM-02, 2026-10-15 (synthetic image)",640,480,true,Project data (simulated),INS-V-261015-02A
+IMG-V-261015-02B-1,inspection_camera,inspection/IMG-V-261015-02B-1.jpg,"Flow marks on deck face, DCM-02, 2026-10-15 (synthetic image)",640,480,true,Project data (simulated),INS-V-261015-02B
+IMG-V-261015-02B-2,inspection_camera,inspection/IMG-V-261015-02B-2.jpg,"Cold shut on front cover face, DCM-02, 2026-10-15 (synthetic image)",640,480,true,Project data (simulated),INS-V-261015-02B
+IMG-V-261015-04A-1,inspection_camera,inspection/IMG-V-261015-04A-1.jpg,"Heat check marks on deck face, DCM-04, 2026-10-15 (synthetic image)",640,480,true,Project data (simulated),INS-V-261015-04A
+IMG-V-261015-04B-1,inspection_camera,inspection/IMG-V-261015-04B-1.jpg,"Heat check marks on deck face, DCM-04, 2026-10-15 (synthetic image)",640,480,true,Project data (simulated),INS-V-261015-04B

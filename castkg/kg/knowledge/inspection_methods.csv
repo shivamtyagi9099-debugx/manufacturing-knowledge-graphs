@@ -1,0 +1,8 @@
+id,name,aliases,finds,description,source_ids
+IM-VISUAL,Visual inspection,visual check|visually inspected|visual examination,surface,"100% visual check of the part surface: castings after trimming, body panels by eye or camera at the end of the line.",SRC-PLANT|SRC-PANELCHECK
+IM-XRAY,X-ray radiography,x-ray|xray|radiography|radiographic inspection,internal,Radiographic inspection for internal voids.,SRC-WIKI-CD
+IM-CT,Industrial CT scanning,ct|ct scan|computed tomography,internal,3D X-ray computed tomography for internal voids.,SRC-WIKI-CD
+IM-UT,Ultrasonic testing,ultrasonic|ut,internal,Ultrasonic inspection for internal discontinuities.,SRC-WIKI-CD
+IM-DPI,Dye penetrant inspection,dye penetrant|liquid penetrant|dpi|lpi,surface,"Finds surface-breaking defects in casting, forging and welding. Works only on non-porous materials and only finds surface flaws.",SRC-WIKI-DPI
+IM-LEAK,Pressure leak test,leak test|pressure test|leak testing,internal,Pressure-tightness test. Porosity can make a part leak.,SRC-WIKI-PS
+IM-SECTION,Sectioning and magnified examination,sectioning|cut section|metallographic section|magnified examination,internal,Fracture or cut the casting and examine the porosity under at least 5-10x magnification (fracturing usually shows it better than cutting). Gas porosity is round and smooth; shrinkage porosity is rough and jagged.,SRC-HG-P1|SRC-HG-P3

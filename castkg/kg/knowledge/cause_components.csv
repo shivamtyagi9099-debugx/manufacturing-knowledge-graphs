@@ -1,0 +1,38 @@
+cause_id,component_id,source_ids,ref
+CAU-LOW-DIE-TEMP,CMP-TCU,SRC-HG-DT,Hot oil temperature and flow
+CAU-LOW-DIE-TEMP,CMP-COOLING,SRC-HG-DT,Water flow rate
+CAU-LOW-DIE-TEMP,CMP-SPRAY,SRC-HG-DT,Spray cools the die
+CAU-LOW-METAL-TEMP,CMP-MELT,SRC-PLANT,Holding furnace setpoint
+CAU-HIGH-METAL-TEMP,CMP-MELT,SRC-PLANT,Holding furnace setpoint
+CAU-POOR-VENTING,CMP-DIE,SRC-WIKI-CD,Vents of the die cavity
+CAU-VACUUM-FAULT,CMP-VACUUM,SRC-WIKI-DC,Vacuum system
+CAU-AIR-ENTRAPMENT,CMP-SHOT-END,SRC-HG-P1,Air trapped in the shot sleeve
+CAU-EXCESS-DIE-SPRAY,CMP-SPRAY,SRC-HG-P3,Die spray
+CAU-EXCESS-PLUNGER-LUBE,CMP-SHOT-END,SRC-HG-P3,Plunger tip lubrication
+CAU-WATER-ON-DIE,CMP-COOLING,SRC-HG-P3,Leaking water lines
+CAU-WATER-ON-DIE,CMP-SPRAY,SRC-HG-P3,Dripping sprayers
+CAU-WATER-ON-DIE,CMP-HYDRAULICS,SRC-HG-P3,Leaking hydraulic cylinders
+CAU-HYDROGEN-IN-MELT,CMP-MELT,SRC-WIKI-CD,Melt treatment
+CAU-DIRTY-METAL,CMP-MELT,SRC-WIKI-CD,Melt cleanliness
+CAU-LOW-INTENSIFICATION,CMP-HYDRAULICS,SRC-HG-P4,Intensifier and nitrogen pre-charge
+CAU-THIN-BISCUIT,CMP-SHOT-END,SRC-HG-P4,Biscuit in the shot sleeve
+CAU-HOT-SPOT,CMP-DIE,SRC-HG-P4,Casting configuration
+CAU-DIE-OVERHEATING,CMP-COOLING,SRC-HG-SOLD,Add water channels
+CAU-HIGH-GATE-VELOCITY,CMP-DIE,SRC-HG-SOLD,Gate
+CAU-LOW-IRON-ALLOY,CMP-MELT,SRC-PLANT,Alloy delivered to the holding furnace
+CAU-ROUGH-DIE-SURFACE,CMP-DIE,SRC-HG-SOLD,Die surface
+CAU-THERMAL-CYCLING,CMP-DIE,SRC-WIKI-DC,Die surface
+CAU-SPRAY-THERMAL-SHOCK,CMP-SPRAY,SRC-MAGMA,Die spray
+CAU-DIE-HEAT-TREATMENT,CMP-DIE,SRC-PAW13,Die steel
+CAU-UNEVEN-COOLING,CMP-COOLING,SRC-DYN,Die cooling
+CAU-SHARP-CORNERS,CMP-DIE,SRC-DYN,Part and die geometry
+CAU-POOR-GATING,CMP-DIE,SRC-DYN,Gate and runner design
+CAU-THIN-SECTION,CMP-DIE,SRC-NPTEL,Part design
+CAU-LOW-CLAMP-FORCE,CMP-CLAMP,SRC-DYN,Machine tonnage
+CAU-DIE-WEAR,CMP-DIE,SRC-DYN,Parting line
+CAU-DIE-GALLING,CMP-STAMP-DIE,SRC-FAB-GALL,Sheet particles weld onto the surface of the stamping die
+CAU-PANEL-RUBBING,CMP-PANEL-RACKS,SRC-PAT-DUNNAGE,Dunnage holds the parts so they do not rub against adjacent parts
+CAU-DEBRIS-ON-BLANK,CMP-BLANK-WASHER,SRC-FM-WASHER,Brush rolls clean debris off the stock before stamping
+CAU-DIE-SURFACE-DEFECT,CMP-STAMP-DIE,SRC-PAT-DING,Die and/or tool defects
+CAU-NO-OIL-FILM,CMP-BLANK-OILER,SRC-FM-WASHER,"The washer leaves a fresh oil film, the amount needed for storing or stamping"
+CAU-DAMP-STORAGE,CMP-PANEL-RACKS,SRC-PLANT,Panels wait in the racks in the storage area

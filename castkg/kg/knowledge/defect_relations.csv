@@ -1,0 +1,2 @@
+defect_id,related_defect_id,type,source_ids,ref
+DEF-BLISTER,DEF-GAS-POROSITY,VARIANT_OF,SRC-HG-BL,Blisters are gas porosity that happens to be near the surface

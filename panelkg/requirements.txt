@@ -1,0 +1,4 @@
+neo4j>=5.28,<7        # official Neo4j Python driver (Bolt protocol)
+PyYAML>=6.0           # reads eval/questions.yaml
+Pillow>=10.0          # images: bounding boxes, register-image
+pytest>=7.0           # tests

@@ -1,0 +1,43 @@
+procedure_id,part_id,qty,note,source_ids
+PRC-MEASURE-DIE-TEMP,SP-104,1,probe for surface readings,SRC-PLANT
+PRC-MEASURE-DIE-TEMP,SP-103,1,replace if the in-die reading is faulty,SRC-PLANT
+PRC-RAISE-LOCAL-DIE-TEMP,SP-107,1,reduce water flow to the area,SRC-PLANT
+PRC-RAISE-LOCAL-DIE-TEMP,SP-116,1,add an overflow near the defect,SRC-PLANT
+PRC-RAISE-DIE-TEMP-TCU,SP-101,1,if the TCU cannot reach its setpoint,SRC-PLANT
+PRC-RAISE-DIE-TEMP-TCU,SP-102,1,if the TCU pump leaks,SRC-PLANT
+PRC-CLEAN-VENTS,SP-115,1,replace a worn or blocked chill vent,SRC-PLANT
+PRC-CHECK-VACUUM,SP-113,1,replace a leaking shut-off valve,SRC-PLANT
+PRC-CHECK-VACUUM,SP-114,1,replace a clogged filter,SRC-PLANT
+PRC-REDUCE-DIE-SPRAY,SP-108,1,smaller or re-aimed nozzles,SRC-PLANT
+PRC-REDUCE-PLUNGER-LUBE,SP-110,1,replace a worn tip,SRC-PLANT
+PRC-REDUCE-PLUNGER-LUBE,SP-112,1,replace a worn dosing nozzle,SRC-PLANT
+PRC-FIX-WATER-LEAKS,SP-105,2,leaking fittings,SRC-PLANT
+PRC-FIX-WATER-LEAKS,SP-106,1,leaking hoses,SRC-PLANT
+PRC-FIX-WATER-LEAKS,SP-109,1,dripping spray manifold,SRC-PLANT
+PRC-FIX-WATER-LEAKS,SP-119,1,leaking hydraulic cylinder,SRC-PLANT
+PRC-DEGAS-MELT,SP-121,1,worn rotor,SRC-PLANT
+PRC-DEGAS-MELT,SP-122,1,worn shaft,SRC-PLANT
+PRC-CLEAN-MELT,SP-123,1,one pack per shift,SRC-PLANT
+PRC-CLEAN-MELT,SP-124,1,skimming,SRC-PLANT
+PRC-CHECK-INTENSIFICATION,SP-120,1,re-charge accumulator nitrogen,SRC-PLANT
+PRC-COOL-HOT-SPOT,SP-106,1,extra cooling line,SRC-PLANT
+PRC-COOL-HOT-SPOT,SP-107,1,flow control for the new line,SRC-PLANT
+PRC-BALANCE-DIE-COOLING,SP-107,2,balance circuits,SRC-PLANT
+PRC-BALANCE-DIE-COOLING,SP-105,2,replace restrictive fittings,SRC-PLANT
+PRC-POLISH-DIE,SP-125,1,polishing,SRC-PLANT
+PRC-CHECK-CLAMP,SP-126,1,replace a faulty tie-bar sensor,SRC-PLANT
+PRC-DIE-MAINTENANCE,SP-117,1,replace a heat-checked insert,SRC-PLANT
+PRC-DIE-MAINTENANCE,SP-125,1,polish after repair,SRC-PLANT
+PRC-REMOVE-GALLING,SP-135,1,to remove the build-up,SRC-PLANT
+PRC-REPAIR-DIE-SURFACE,SP-135,1,to polish the repaired spot,SRC-PLANT
+PRC-CLEAN-BLANKS,SP-136,1,if the brush rolls are worn,SRC-PLANT
+PRC-RESTORE-OIL-FILM,SP-137,1,if the nozzles are blocked,SRC-PLANT
+PRC-SEPARATE-PANELS,SP-138,1,per rack with worn dunnage,SRC-PLANT
+PRC-DRY-STORAGE,SP-139,1,for racks that wait longer,SRC-PLANT
+PRC-REWORK-SCRATCH,SP-128,1,,SRC-PANELCHECK
+PRC-REWORK-SCRATCH,SP-129,1,if the scratch reaches the colour coat,SRC-PANELCHECK
+PRC-REWORK-DENT,SP-130,1,,SRC-PANELCHECK
+PRC-REWORK-DENT,SP-131,1,if paintless repair is not possible,SRC-PANELCHECK
+PRC-REWORK-RUST,SP-132,1,,SRC-PANELCHECK
+PRC-REWORK-RUST,SP-133,1,,SRC-PANELCHECK
+PRC-REWORK-RUST,SP-134,1,if the metal is perforated or weakened,SRC-PANELCHECK

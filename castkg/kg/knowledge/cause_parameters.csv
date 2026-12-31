@@ -1,0 +1,22 @@
+cause_id,parameter_id,direction,source_ids,ref
+CAU-LOW-DIE-TEMP,PAR-DIE-TEMP,too_low,SRC-HG-DT,Cold die
+CAU-LOW-METAL-TEMP,PAR-METAL-TEMP,too_low,SRC-WIKI-DC,Low metal temperature
+CAU-HIGH-METAL-TEMP,PAR-METAL-TEMP,too_high,SRC-WIKI-CD,Overheating
+CAU-LONG-FILL-TIME,PAR-FILL-TIME,too_high,SRC-HG-DT,Fill time vs die temperature
+CAU-AIR-ENTRAPMENT,PAR-SLOW-SHOT,incorrect,SRC-HG-P1,Critical slow-shot speed
+CAU-AIR-ENTRAPMENT,PAR-SLEEVE-FILL,too_low,SRC-HG-P1,Wave forms below about 50% fill
+CAU-EXCESS-DIE-SPRAY,PAR-DIE-SPRAY,too_high,SRC-HG-P3,Reduce die spray
+CAU-EXCESS-PLUNGER-LUBE,PAR-PLUNGER-LUBE,too_high,SRC-HG-P3,Over-applied plunger lubricant
+CAU-VACUUM-FAULT,PAR-VACUUM-LEVEL,insufficient,SRC-HG-P3,Vacuum problems
+CAU-HYDROGEN-IN-MELT,PAR-MELT-HYDROGEN,too_high,SRC-WIKI-CD,Dissolved hydrogen
+CAU-LOW-INTENSIFICATION,PAR-INTENS-PRESSURE,too_low,SRC-HG-P4,Minimum pressures
+CAU-THIN-BISCUIT,PAR-BISCUIT,too_low,SRC-HG-P4,Minimum biscuit
+CAU-HOT-SPOT,PAR-DIE-TEMP,too_high_locally,SRC-HG-P4,Hottest spot solidifies last
+CAU-EARLY-EJECTION,PAR-CYCLE-TIME,too_low,SRC-HG-BL,Slow the cycle to cool the die
+CAU-DIE-OVERHEATING,PAR-DIE-TEMP,too_high,SRC-KOH21,Die surface above the critical temperature
+CAU-HIGH-GATE-VELOCITY,PAR-GATE-VELOCITY,too_high,SRC-HG-SOLD,Keep gate velocity low
+CAU-LOW-IRON-ALLOY,PAR-ALLOY-FE,too_low,SRC-WIKI-DC|SRC-KOH21,Low-iron alloys
+CAU-THERMAL-CYCLING,PAR-DIE-TEMP,fluctuating,SRC-WIKI-DC,Large temperature change every cycle
+CAU-SPRAY-THERMAL-SHOCK,PAR-DIE-SPRAY,too_high,SRC-MAGMA,Spray-induced rapid cooling
+CAU-UNEVEN-COOLING,PAR-DIE-TEMP,uneven,SRC-DYN,Uneven thermal gradients
+CAU-LOW-CLAMP-FORCE,PAR-CLAMP-FORCE,too_low,SRC-DYN,Insufficient tonnage

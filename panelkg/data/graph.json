@@ -1,0 +1,982 @@
+{
+  "nodes": [
+    {
+      "label": "ObjectType",
+      "id": "OBJ-BODY-PANEL",
+      "properties": {
+        "id": "OBJ-BODY-PANEL",
+        "managed_by": "panelkg-demo-v1",
+        "name": "car_body_panel"
+      }
+    },
+    {
+      "label": "Source",
+      "id": "SRC-PANELCHECK-CATALOG",
+      "properties": {
+        "id": "SRC-PANELCHECK-CATALOG",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Original PanelCheck catalog",
+        "file": "data/panel_catalog.json",
+        "kind": "project_catalog",
+        "description": "Copied from the original DBMS project; inventory is simulated."
+      }
+    },
+    {
+      "label": "Defect",
+      "id": "DEF-NORMAL",
+      "properties": {
+        "id": "DEF-NORMAL",
+        "managed_by": "panelkg-demo-v1",
+        "class_name": "normal",
+        "display_name": "Normal / No Defect",
+        "name": "Normal / No Defect",
+        "description": "No visible scratch, dent, or rust is assigned to this example. The catalog recommends no repair steps or parts for the normal class."
+      }
+    },
+    {
+      "label": "Document",
+      "id": "DOC-NORMAL",
+      "properties": {
+        "id": "DOC-NORMAL",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Normal / No Defect: body-panel study note",
+        "title": "Normal / No Defect: body-panel study note",
+        "file": "documents/normal.md"
+      }
+    },
+    {
+      "label": "Chunk",
+      "id": "DOC-NORMAL#01",
+      "properties": {
+        "id": "DOC-NORMAL#01",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Normal / No Defect: body-panel study note / Visible condition",
+        "text": "Normal / No Defect: body-panel study note. Visible condition: No visible scratch, dent, or rust is assigned to this example. The catalog recommends no repair steps or parts for the normal class.",
+        "seq": 1,
+        "doc_id": "DOC-NORMAL",
+        "doc_title": "Normal / No Defect: body-panel study note"
+      }
+    },
+    {
+      "label": "Image",
+      "id": "IMG-NORMAL",
+      "properties": {
+        "id": "IMG-NORMAL",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Normal example photo",
+        "file": "images/normal.jpg",
+        "assigned_class": "normal",
+        "annotation_method": "Human-reviewed source label; no inference in PanelKG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:110_ans_de_l%27automobile_au_Grand_Palais_-_Arrol-Johnston_3_cylindres_20_CV_limousine_%C3%A0_toit_d%C3%A9montable_-_1904_-_005.jpg",
+        "licence": "CC BY-SA 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "attribution": "Thesupermat"
+      }
+    },
+    {
+      "label": "Defect",
+      "id": "DEF-SCRATCH",
+      "properties": {
+        "id": "DEF-SCRATCH",
+        "managed_by": "panelkg-demo-v1",
+        "class_name": "scratch",
+        "display_name": "Scratch",
+        "name": "Scratch",
+        "description": "A visible mark in the panel finish. The catalog asks a repairer to inspect its depth before choosing polishing or refinishing."
+      }
+    },
+    {
+      "label": "RepairStep",
+      "id": "scratch-step-01",
+      "properties": {
+        "id": "scratch-step-01",
+        "managed_by": "panelkg-demo-v1",
+        "step_id": "scratch-step-01",
+        "name": "Scratch repair step 1",
+        "instruction": "Have a qualified repairer clean the panel, inspect the scratch depth, and confirm whether it is limited to the clear coat or has exposed the colour coat, primer, or bare metal."
+      }
+    },
+    {
+      "label": "RepairStep",
+      "id": "scratch-step-02",
+      "properties": {
+        "id": "scratch-step-02",
+        "managed_by": "panelkg-demo-v1",
+        "step_id": "scratch-step-02",
+        "name": "Scratch repair step 2",
+        "instruction": "For a minor finish defect, use the appropriate graded abrasive to refine the damaged area, then compound and polish it; deeper paint damage requires the vehicle maker's approved primer, colour, and clear-coat refinishing process."
+      }
+    },
+    {
+      "label": "RepairStep",
+      "id": "scratch-step-03",
+      "properties": {
+        "id": "scratch-step-03",
+        "managed_by": "panelkg-demo-v1",
+        "step_id": "scratch-step-03",
+        "name": "Scratch repair step 3",
+        "instruction": "Clean and inspect the finished area under suitable lighting; if the scratch remains visible, exposes metal, or crosses a panel edge, refer it for professional refinishing."
+      }
+    },
+    {
+      "label": "Part",
+      "id": "SIM-SCR-001",
+      "properties": {
+        "id": "SIM-SCR-001",
+        "managed_by": "panelkg-demo-v1",
+        "part_id": "SIM-SCR-001",
+        "part_name": "Mock fine abrasive and polishing kit",
+        "name": "Mock fine abrasive and polishing kit"
+      }
+    },
+    {
+      "label": "InventoryRecord",
+      "id": "INV-SIM-SCR-001",
+      "properties": {
+        "id": "INV-SIM-SCR-001",
+        "managed_by": "panelkg-demo-v1",
+        "inventory_id": "SIM-SCR-001",
+        "name": "Inventory for SIM-SCR-001",
+        "mock_price": 899.0,
+        "currency": "INR",
+        "fake_stock_quantity": 14,
+        "availability_status": "in_stock",
+        "last_updated": "2026-08-19",
+        "is_simulated": true
+      }
+    },
+    {
+      "label": "Part",
+      "id": "SIM-SCR-002",
+      "properties": {
+        "id": "SIM-SCR-002",
+        "managed_by": "panelkg-demo-v1",
+        "part_id": "SIM-SCR-002",
+        "part_name": "Mock colour-matched touch-up paint kit",
+        "name": "Mock colour-matched touch-up paint kit"
+      }
+    },
+    {
+      "label": "InventoryRecord",
+      "id": "INV-SIM-SCR-002",
+      "properties": {
+        "id": "INV-SIM-SCR-002",
+        "managed_by": "panelkg-demo-v1",
+        "inventory_id": "SIM-SCR-002",
+        "name": "Inventory for SIM-SCR-002",
+        "mock_price": 749.0,
+        "currency": "INR",
+        "fake_stock_quantity": 4,
+        "availability_status": "low_stock",
+        "last_updated": "2026-08-19",
+        "is_simulated": true
+      }
+    },
+    {
+      "label": "Document",
+      "id": "DOC-SCRATCH",
+      "properties": {
+        "id": "DOC-SCRATCH",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Scratch: body-panel study note",
+        "title": "Scratch: body-panel study note",
+        "file": "documents/scratch.md"
+      }
+    },
+    {
+      "label": "Chunk",
+      "id": "DOC-SCRATCH#01",
+      "properties": {
+        "id": "DOC-SCRATCH#01",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Scratch: body-panel study note / Visible condition",
+        "text": "Scratch: body-panel study note. Visible condition: A visible mark in the panel finish. The catalog asks a repairer to inspect its depth before choosing polishing or refinishing.",
+        "seq": 1,
+        "doc_id": "DOC-SCRATCH",
+        "doc_title": "Scratch: body-panel study note"
+      }
+    },
+    {
+      "label": "Chunk",
+      "id": "DOC-SCRATCH#02",
+      "properties": {
+        "id": "DOC-SCRATCH#02",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Scratch: body-panel study note / Repair guidance",
+        "text": "Scratch: body-panel study note. Repair guidance: Step 1: Have a qualified repairer clean the panel, inspect the scratch depth, and confirm whether it is limited to the clear coat or has exposed the colour coat, primer, or bare metal. Step 2: For a minor finish defect, use the appropriate graded abrasive to refine the damaged area, then compound and polish it; deeper paint damage requires the vehicle maker's approved primer, colour, and clear-coat refinishing process. Step 3: Clean and inspect the finished area under suitable lighting; if the scratch remains visible, exposes metal, or crosses a panel edge, refer it for professional refinishing. Related catalog items: SIM-SCR-001 Mock fine abrasive and polishing kit; SIM-SCR-002 Mock colour-matched touch-up paint kit.",
+        "seq": 2,
+        "doc_id": "DOC-SCRATCH",
+        "doc_title": "Scratch: body-panel study note"
+      }
+    },
+    {
+      "label": "Image",
+      "id": "IMG-SCRATCH",
+      "properties": {
+        "id": "IMG-SCRATCH",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Scratch example photo",
+        "file": "images/scratch.jpg",
+        "assigned_class": "scratch",
+        "annotation_method": "Human-reviewed source label; no inference in PanelKG",
+        "source_url": "https://huggingface.co/datasets/DrBimmer/car-parts-and-damage-dataset/resolve/2dbf46f7e23eb0d6f551d38e4f77a11fe9d045b9/Car%20parts%20dataset/File1/img/Car%20damages%20254.png",
+        "licence": "CC0-1.0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Humans in the Loop / CC0 1.0"
+      }
+    },
+    {
+      "label": "Defect",
+      "id": "DEF-DENT",
+      "properties": {
+        "id": "DEF-DENT",
+        "managed_by": "panelkg-demo-v1",
+        "class_name": "dent",
+        "display_name": "Dent",
+        "name": "Dent",
+        "description": "A visible change in the panel contour. The catalog asks a repairer to inspect the paint, panel material, and access before choosing the repair method."
+      }
+    },
+    {
+      "label": "RepairStep",
+      "id": "dent-step-01",
+      "properties": {
+        "id": "dent-step-01",
+        "managed_by": "panelkg-demo-v1",
+        "step_id": "dent-step-01",
+        "name": "Dent repair step 1",
+        "instruction": "Have a qualified repairer pre-clean the panel and inspect the dent, paint condition, panel material, nearby reinforcements, and access behind the damaged area before choosing a repair method."
+      }
+    },
+    {
+      "label": "RepairStep",
+      "id": "dent-step-02",
+      "properties": {
+        "id": "dent-step-02",
+        "managed_by": "panelkg-demo-v1",
+        "step_id": "dent-step-02",
+        "name": "Dent repair step 2",
+        "instruction": "Use an OEM-approved paintless dent-repair method only when the paint and metal are suitable; otherwise remove the damaged finish, restore the panel contour, and apply body filler or glaze according to the repair-product and vehicle-maker procedures."
+      }
+    },
+    {
+      "label": "RepairStep",
+      "id": "dent-step-03",
+      "properties": {
+        "id": "dent-step-03",
+        "managed_by": "panelkg-demo-v1",
+        "step_id": "dent-step-03",
+        "name": "Dent repair step 3",
+        "instruction": "Sand and prepare the repaired area for primer and paint, then verify the panel contour, gaps, finish, and refitted trim during the final inspection."
+      }
+    },
+    {
+      "label": "Part",
+      "id": "SIM-DEN-001",
+      "properties": {
+        "id": "SIM-DEN-001",
+        "managed_by": "panelkg-demo-v1",
+        "part_id": "SIM-DEN-001",
+        "part_name": "Mock paintless dent-repair tool set",
+        "name": "Mock paintless dent-repair tool set"
+      }
+    },
+    {
+      "label": "InventoryRecord",
+      "id": "INV-SIM-DEN-001",
+      "properties": {
+        "id": "INV-SIM-DEN-001",
+        "managed_by": "panelkg-demo-v1",
+        "inventory_id": "SIM-DEN-001",
+        "name": "Inventory for SIM-DEN-001",
+        "mock_price": 2499.0,
+        "currency": "INR",
+        "fake_stock_quantity": 7,
+        "availability_status": "in_stock",
+        "last_updated": "2026-08-19",
+        "is_simulated": true
+      }
+    },
+    {
+      "label": "Part",
+      "id": "SIM-DEN-002",
+      "properties": {
+        "id": "SIM-DEN-002",
+        "managed_by": "panelkg-demo-v1",
+        "part_id": "SIM-DEN-002",
+        "part_name": "Mock body filler and applicator kit",
+        "name": "Mock body filler and applicator kit"
+      }
+    },
+    {
+      "label": "InventoryRecord",
+      "id": "INV-SIM-DEN-002",
+      "properties": {
+        "id": "INV-SIM-DEN-002",
+        "managed_by": "panelkg-demo-v1",
+        "inventory_id": "SIM-DEN-002",
+        "name": "Inventory for SIM-DEN-002",
+        "mock_price": 1099.0,
+        "currency": "INR",
+        "fake_stock_quantity": 3,
+        "availability_status": "low_stock",
+        "last_updated": "2026-08-19",
+        "is_simulated": true
+      }
+    },
+    {
+      "label": "Document",
+      "id": "DOC-DENT",
+      "properties": {
+        "id": "DOC-DENT",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Dent: body-panel study note",
+        "title": "Dent: body-panel study note",
+        "file": "documents/dent.md"
+      }
+    },
+    {
+      "label": "Chunk",
+      "id": "DOC-DENT#01",
+      "properties": {
+        "id": "DOC-DENT#01",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Dent: body-panel study note / Visible condition",
+        "text": "Dent: body-panel study note. Visible condition: A visible change in the panel contour. The catalog asks a repairer to inspect the paint, panel material, and access before choosing the repair method.",
+        "seq": 1,
+        "doc_id": "DOC-DENT",
+        "doc_title": "Dent: body-panel study note"
+      }
+    },
+    {
+      "label": "Chunk",
+      "id": "DOC-DENT#02",
+      "properties": {
+        "id": "DOC-DENT#02",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Dent: body-panel study note / Repair guidance",
+        "text": "Dent: body-panel study note. Repair guidance: Step 1: Have a qualified repairer pre-clean the panel and inspect the dent, paint condition, panel material, nearby reinforcements, and access behind the damaged area before choosing a repair method. Step 2: Use an OEM-approved paintless dent-repair method only when the paint and metal are suitable; otherwise remove the damaged finish, restore the panel contour, and apply body filler or glaze according to the repair-product and vehicle-maker procedures. Step 3: Sand and prepare the repaired area for primer and paint, then verify the panel contour, gaps, finish, and refitted trim during the final inspection. Related catalog items: SIM-DEN-001 Mock paintless dent-repair tool set; SIM-DEN-002 Mock body filler and applicator kit.",
+        "seq": 2,
+        "doc_id": "DOC-DENT",
+        "doc_title": "Dent: body-panel study note"
+      }
+    },
+    {
+      "label": "Image",
+      "id": "IMG-DENT",
+      "properties": {
+        "id": "IMG-DENT",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Dent example photo",
+        "file": "images/dent.jpg",
+        "assigned_class": "dent",
+        "annotation_method": "Human-reviewed source label; no inference in PanelKG",
+        "source_url": "https://huggingface.co/datasets/DrBimmer/car-parts-and-damage-dataset/resolve/2dbf46f7e23eb0d6f551d38e4f77a11fe9d045b9/Car%20parts%20dataset/File1/img/Car%20damages%20702.png",
+        "licence": "CC0-1.0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "Humans in the Loop / CC0 1.0"
+      }
+    },
+    {
+      "label": "Defect",
+      "id": "DEF-RUST",
+      "properties": {
+        "id": "DEF-RUST",
+        "managed_by": "panelkg-demo-v1",
+        "class_name": "rust",
+        "display_name": "Rust",
+        "name": "Rust",
+        "description": "Visible corrosion on the panel. The catalog asks a repairer to assess its extent before selecting removal, protection, or panel repair."
+      }
+    },
+    {
+      "label": "RepairStep",
+      "id": "rust-step-01",
+      "properties": {
+        "id": "rust-step-01",
+        "managed_by": "panelkg-demo-v1",
+        "step_id": "rust-step-01",
+        "name": "Rust repair step 1",
+        "instruction": "Have a qualified repairer clean the area, remove trim as required, and inspect both sides of the panel to determine whether corrosion is superficial or has perforated or structurally weakened the metal."
+      }
+    },
+    {
+      "label": "RepairStep",
+      "id": "rust-step-02",
+      "properties": {
+        "id": "rust-step-02",
+        "managed_by": "panelkg-demo-v1",
+        "step_id": "rust-step-02",
+        "name": "Rust repair step 2",
+        "instruction": "Remove the affected coating and corrosion to sound metal using the approved abrasive and repair process; perforated or weakened metal must be repaired or replaced using the vehicle maker's body-repair instructions."
+      }
+    },
+    {
+      "label": "RepairStep",
+      "id": "rust-step-03",
+      "properties": {
+        "id": "rust-step-03",
+        "managed_by": "panelkg-demo-v1",
+        "step_id": "rust-step-03",
+        "name": "Rust repair step 3",
+        "instruction": "Restore the specified primer, paint, seam sealer, cavity protection, and undercoating as applicable, then inspect the completed repair for full coverage and corrosion protection."
+      }
+    },
+    {
+      "label": "Part",
+      "id": "SIM-RUS-001",
+      "properties": {
+        "id": "SIM-RUS-001",
+        "managed_by": "panelkg-demo-v1",
+        "part_id": "SIM-RUS-001",
+        "part_name": "Mock corrosion-removal abrasive kit",
+        "name": "Mock corrosion-removal abrasive kit"
+      }
+    },
+    {
+      "label": "InventoryRecord",
+      "id": "INV-SIM-RUS-001",
+      "properties": {
+        "id": "INV-SIM-RUS-001",
+        "managed_by": "panelkg-demo-v1",
+        "inventory_id": "SIM-RUS-001",
+        "name": "Inventory for SIM-RUS-001",
+        "mock_price": 649.0,
+        "currency": "INR",
+        "fake_stock_quantity": 11,
+        "availability_status": "in_stock",
+        "last_updated": "2026-08-19",
+        "is_simulated": true
+      }
+    },
+    {
+      "label": "Part",
+      "id": "SIM-RUS-002",
+      "properties": {
+        "id": "SIM-RUS-002",
+        "managed_by": "panelkg-demo-v1",
+        "part_id": "SIM-RUS-002",
+        "part_name": "Mock automotive corrosion-protection coating kit",
+        "name": "Mock automotive corrosion-protection coating kit"
+      }
+    },
+    {
+      "label": "InventoryRecord",
+      "id": "INV-SIM-RUS-002",
+      "properties": {
+        "id": "INV-SIM-RUS-002",
+        "managed_by": "panelkg-demo-v1",
+        "inventory_id": "SIM-RUS-002",
+        "name": "Inventory for SIM-RUS-002",
+        "mock_price": 1399.0,
+        "currency": "INR",
+        "fake_stock_quantity": 0,
+        "availability_status": "out_of_stock",
+        "last_updated": "2026-08-19",
+        "is_simulated": true
+      }
+    },
+    {
+      "label": "Part",
+      "id": "SIM-RUS-003",
+      "properties": {
+        "id": "SIM-RUS-003",
+        "managed_by": "panelkg-demo-v1",
+        "part_id": "SIM-RUS-003",
+        "part_name": "Mock replacement outer panel",
+        "name": "Mock replacement outer panel"
+      }
+    },
+    {
+      "label": "InventoryRecord",
+      "id": "INV-SIM-RUS-003",
+      "properties": {
+        "id": "INV-SIM-RUS-003",
+        "managed_by": "panelkg-demo-v1",
+        "inventory_id": "SIM-RUS-003",
+        "name": "Inventory for SIM-RUS-003",
+        "mock_price": 8999.0,
+        "currency": "INR",
+        "fake_stock_quantity": 2,
+        "availability_status": "low_stock",
+        "last_updated": "2026-08-19",
+        "is_simulated": true
+      }
+    },
+    {
+      "label": "Document",
+      "id": "DOC-RUST",
+      "properties": {
+        "id": "DOC-RUST",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Rust: body-panel study note",
+        "title": "Rust: body-panel study note",
+        "file": "documents/rust.md"
+      }
+    },
+    {
+      "label": "Chunk",
+      "id": "DOC-RUST#01",
+      "properties": {
+        "id": "DOC-RUST#01",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Rust: body-panel study note / Visible condition",
+        "text": "Rust: body-panel study note. Visible condition: Visible corrosion on the panel. The catalog asks a repairer to assess its extent before selecting removal, protection, or panel repair.",
+        "seq": 1,
+        "doc_id": "DOC-RUST",
+        "doc_title": "Rust: body-panel study note"
+      }
+    },
+    {
+      "label": "Chunk",
+      "id": "DOC-RUST#02",
+      "properties": {
+        "id": "DOC-RUST#02",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Rust: body-panel study note / Repair guidance",
+        "text": "Rust: body-panel study note. Repair guidance: Step 1: Have a qualified repairer clean the area, remove trim as required, and inspect both sides of the panel to determine whether corrosion is superficial or has perforated or structurally weakened the metal. Step 2: Remove the affected coating and corrosion to sound metal using the approved abrasive and repair process; perforated or weakened metal must be repaired or replaced using the vehicle maker's body-repair instructions. Step 3: Restore the specified primer, paint, seam sealer, cavity protection, and undercoating as applicable, then inspect the completed repair for full coverage and corrosion protection. Related catalog items: SIM-RUS-001 Mock corrosion-removal abrasive kit; SIM-RUS-002 Mock automotive corrosion-protection coating kit; SIM-RUS-003 Mock replacement outer panel.",
+        "seq": 2,
+        "doc_id": "DOC-RUST",
+        "doc_title": "Rust: body-panel study note"
+      }
+    },
+    {
+      "label": "Image",
+      "id": "IMG-RUST",
+      "properties": {
+        "id": "IMG-RUST",
+        "managed_by": "panelkg-demo-v1",
+        "name": "Rust example photo",
+        "file": "images/rust.jpg",
+        "assigned_class": "rust",
+        "annotation_method": "Human-reviewed source label; no inference in PanelKG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:025_Durchgerostet_Karosserie_-_car_bodywork_rusted_through_in_BMW_318i_E46.jpg",
+        "licence": "CC BY 3.0",
+        "licence_url": "https://creativecommons.org/licenses/by/3.0",
+        "attribution": "Marek \u015alusarczyk (Tupungato) Photo portfolio"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "start": "OBJ-BODY-PANEL",
+      "type": "CAN_HAVE",
+      "end": "DEF-NORMAL",
+      "properties": {}
+    },
+    {
+      "start": "DEF-NORMAL",
+      "type": "CITED_IN",
+      "end": "SRC-PANELCHECK-CATALOG",
+      "properties": {}
+    },
+    {
+      "start": "DOC-NORMAL",
+      "type": "ABOUT",
+      "end": "DEF-NORMAL",
+      "properties": {}
+    },
+    {
+      "start": "DOC-NORMAL",
+      "type": "CITES",
+      "end": "SRC-PANELCHECK-CATALOG",
+      "properties": {}
+    },
+    {
+      "start": "DOC-NORMAL",
+      "type": "HAS_CHUNK",
+      "end": "DOC-NORMAL#01",
+      "properties": {}
+    },
+    {
+      "start": "DOC-NORMAL#01",
+      "type": "MENTIONS",
+      "end": "DEF-NORMAL",
+      "properties": {}
+    },
+    {
+      "start": "IMG-NORMAL",
+      "type": "SHOWS",
+      "end": "DEF-NORMAL",
+      "properties": {}
+    },
+    {
+      "start": "OBJ-BODY-PANEL",
+      "type": "CAN_HAVE",
+      "end": "DEF-SCRATCH",
+      "properties": {}
+    },
+    {
+      "start": "DEF-SCRATCH",
+      "type": "CITED_IN",
+      "end": "SRC-PANELCHECK-CATALOG",
+      "properties": {}
+    },
+    {
+      "start": "DEF-SCRATCH",
+      "type": "HAS_REPAIR_STEP",
+      "end": "scratch-step-01",
+      "properties": {
+        "position": 1
+      }
+    },
+    {
+      "start": "DEF-SCRATCH",
+      "type": "HAS_REPAIR_STEP",
+      "end": "scratch-step-02",
+      "properties": {
+        "position": 2
+      }
+    },
+    {
+      "start": "DEF-SCRATCH",
+      "type": "HAS_REPAIR_STEP",
+      "end": "scratch-step-03",
+      "properties": {
+        "position": 3
+      }
+    },
+    {
+      "start": "DEF-SCRATCH",
+      "type": "MAY_REQUIRE",
+      "end": "SIM-SCR-001",
+      "properties": {}
+    },
+    {
+      "start": "SIM-SCR-001",
+      "type": "HAS_INVENTORY",
+      "end": "INV-SIM-SCR-001",
+      "properties": {}
+    },
+    {
+      "start": "DEF-SCRATCH",
+      "type": "MAY_REQUIRE",
+      "end": "SIM-SCR-002",
+      "properties": {}
+    },
+    {
+      "start": "SIM-SCR-002",
+      "type": "HAS_INVENTORY",
+      "end": "INV-SIM-SCR-002",
+      "properties": {}
+    },
+    {
+      "start": "DOC-SCRATCH",
+      "type": "ABOUT",
+      "end": "DEF-SCRATCH",
+      "properties": {}
+    },
+    {
+      "start": "DOC-SCRATCH",
+      "type": "CITES",
+      "end": "SRC-PANELCHECK-CATALOG",
+      "properties": {}
+    },
+    {
+      "start": "DOC-SCRATCH",
+      "type": "HAS_CHUNK",
+      "end": "DOC-SCRATCH#01",
+      "properties": {}
+    },
+    {
+      "start": "DOC-SCRATCH#01",
+      "type": "MENTIONS",
+      "end": "DEF-SCRATCH",
+      "properties": {}
+    },
+    {
+      "start": "DOC-SCRATCH",
+      "type": "HAS_CHUNK",
+      "end": "DOC-SCRATCH#02",
+      "properties": {}
+    },
+    {
+      "start": "DOC-SCRATCH#02",
+      "type": "MENTIONS",
+      "end": "DEF-SCRATCH",
+      "properties": {}
+    },
+    {
+      "start": "DOC-SCRATCH#02",
+      "type": "MENTIONS",
+      "end": "SIM-SCR-001",
+      "properties": {}
+    },
+    {
+      "start": "DOC-SCRATCH#02",
+      "type": "MENTIONS",
+      "end": "SIM-SCR-002",
+      "properties": {}
+    },
+    {
+      "start": "DOC-SCRATCH#01",
+      "type": "NEXT",
+      "end": "DOC-SCRATCH#02",
+      "properties": {}
+    },
+    {
+      "start": "IMG-SCRATCH",
+      "type": "SHOWS",
+      "end": "DEF-SCRATCH",
+      "properties": {}
+    },
+    {
+      "start": "OBJ-BODY-PANEL",
+      "type": "CAN_HAVE",
+      "end": "DEF-DENT",
+      "properties": {}
+    },
+    {
+      "start": "DEF-DENT",
+      "type": "CITED_IN",
+      "end": "SRC-PANELCHECK-CATALOG",
+      "properties": {}
+    },
+    {
+      "start": "DEF-DENT",
+      "type": "HAS_REPAIR_STEP",
+      "end": "dent-step-01",
+      "properties": {
+        "position": 1
+      }
+    },
+    {
+      "start": "DEF-DENT",
+      "type": "HAS_REPAIR_STEP",
+      "end": "dent-step-02",
+      "properties": {
+        "position": 2
+      }
+    },
+    {
+      "start": "DEF-DENT",
+      "type": "HAS_REPAIR_STEP",
+      "end": "dent-step-03",
+      "properties": {
+        "position": 3
+      }
+    },
+    {
+      "start": "DEF-DENT",
+      "type": "MAY_REQUIRE",
+      "end": "SIM-DEN-001",
+      "properties": {}
+    },
+    {
+      "start": "SIM-DEN-001",
+      "type": "HAS_INVENTORY",
+      "end": "INV-SIM-DEN-001",
+      "properties": {}
+    },
+    {
+      "start": "DEF-DENT",
+      "type": "MAY_REQUIRE",
+      "end": "SIM-DEN-002",
+      "properties": {}
+    },
+    {
+      "start": "SIM-DEN-002",
+      "type": "HAS_INVENTORY",
+      "end": "INV-SIM-DEN-002",
+      "properties": {}
+    },
+    {
+      "start": "DOC-DENT",
+      "type": "ABOUT",
+      "end": "DEF-DENT",
+      "properties": {}
+    },
+    {
+      "start": "DOC-DENT",
+      "type": "CITES",
+      "end": "SRC-PANELCHECK-CATALOG",
+      "properties": {}
+    },
+    {
+      "start": "DOC-DENT",
+      "type": "HAS_CHUNK",
+      "end": "DOC-DENT#01",
+      "properties": {}
+    },
+    {
+      "start": "DOC-DENT#01",
+      "type": "MENTIONS",
+      "end": "DEF-DENT",
+      "properties": {}
+    },
+    {
+      "start": "DOC-DENT",
+      "type": "HAS_CHUNK",
+      "end": "DOC-DENT#02",
+      "properties": {}
+    },
+    {
+      "start": "DOC-DENT#02",
+      "type": "MENTIONS",
+      "end": "DEF-DENT",
+      "properties": {}
+    },
+    {
+      "start": "DOC-DENT#02",
+      "type": "MENTIONS",
+      "end": "SIM-DEN-001",
+      "properties": {}
+    },
+    {
+      "start": "DOC-DENT#02",
+      "type": "MENTIONS",
+      "end": "SIM-DEN-002",
+      "properties": {}
+    },
+    {
+      "start": "DOC-DENT#01",
+      "type": "NEXT",
+      "end": "DOC-DENT#02",
+      "properties": {}
+    },
+    {
+      "start": "IMG-DENT",
+      "type": "SHOWS",
+      "end": "DEF-DENT",
+      "properties": {}
+    },
+    {
+      "start": "OBJ-BODY-PANEL",
+      "type": "CAN_HAVE",
+      "end": "DEF-RUST",
+      "properties": {}
+    },
+    {
+      "start": "DEF-RUST",
+      "type": "CITED_IN",
+      "end": "SRC-PANELCHECK-CATALOG",
+      "properties": {}
+    },
+    {
+      "start": "DEF-RUST",
+      "type": "HAS_REPAIR_STEP",
+      "end": "rust-step-01",
+      "properties": {
+        "position": 1
+      }
+    },
+    {
+      "start": "DEF-RUST",
+      "type": "HAS_REPAIR_STEP",
+      "end": "rust-step-02",
+      "properties": {
+        "position": 2
+      }
+    },
+    {
+      "start": "DEF-RUST",
+      "type": "HAS_REPAIR_STEP",
+      "end": "rust-step-03",
+      "properties": {
+        "position": 3
+      }
+    },
+    {
+      "start": "DEF-RUST",
+      "type": "MAY_REQUIRE",
+      "end": "SIM-RUS-001",
+      "properties": {}
+    },
+    {
+      "start": "SIM-RUS-001",
+      "type": "HAS_INVENTORY",
+      "end": "INV-SIM-RUS-001",
+      "properties": {}
+    },
+    {
+      "start": "DEF-RUST",
+      "type": "MAY_REQUIRE",
+      "end": "SIM-RUS-002",
+      "properties": {}
+    },
+    {
+      "start": "SIM-RUS-002",
+      "type": "HAS_INVENTORY",
+      "end": "INV-SIM-RUS-002",
+      "properties": {}
+    },
+    {
+      "start": "DEF-RUST",
+      "type": "MAY_REQUIRE",
+      "end": "SIM-RUS-003",
+      "properties": {}
+    },
+    {
+      "start": "SIM-RUS-003",
+      "type": "HAS_INVENTORY",
+      "end": "INV-SIM-RUS-003",
+      "properties": {}
+    },
+    {
+      "start": "DOC-RUST",
+      "type": "ABOUT",
+      "end": "DEF-RUST",
+      "properties": {}
+    },
+    {
+      "start": "DOC-RUST",
+      "type": "CITES",
+      "end": "SRC-PANELCHECK-CATALOG",
+      "properties": {}
+    },
+    {
+      "start": "DOC-RUST",
+      "type": "HAS_CHUNK",
+      "end": "DOC-RUST#01",
+      "properties": {}
+    },
+    {
+      "start": "DOC-RUST#01",
+      "type": "MENTIONS",
+      "end": "DEF-RUST",
+      "properties": {}
+    },
+    {
+      "start": "DOC-RUST",
+      "type": "HAS_CHUNK",
+      "end": "DOC-RUST#02",
+      "properties": {}
+    },
+    {
+      "start": "DOC-RUST#02",
+      "type": "MENTIONS",
+      "end": "DEF-RUST",
+      "properties": {}
+    },
+    {
+      "start": "DOC-RUST#02",
+      "type": "MENTIONS",
+      "end": "SIM-RUS-001",
+      "properties": {}
+    },
+    {
+      "start": "DOC-RUST#02",
+      "type": "MENTIONS",
+      "end": "SIM-RUS-002",
+      "properties": {}
+    },
+    {
+      "start": "DOC-RUST#02",
+      "type": "MENTIONS",
+      "end": "SIM-RUS-003",
+      "properties": {}
+    },
+    {
+      "start": "DOC-RUST#01",
+      "type": "NEXT",
+      "end": "DOC-RUST#02",
+      "properties": {}
+    },
+    {
+      "start": "IMG-RUST",
+      "type": "SHOWS",
+      "end": "DEF-RUST",
+      "properties": {}
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+id,name,line,model,tonnage_t,product,commissioned,process
+DCM-01,Die casting machine DCM-01,Line A,Cold-chamber HPDC 2500 t,2500,EB15,2019,die_casting
+DCM-02,Die casting machine DCM-02,Line A,Cold-chamber HPDC 2500 t,2500,EB15,2021,die_casting
+DCM-03,Die casting machine DCM-03,Line B,Cold-chamber HPDC 3200 t,3200,EB20,2018,die_casting
+DCM-04,Die casting machine DCM-04,Line B,Cold-chamber HPDC 3200 t,3200,EB20,2022,die_casting
+PL-01,Body panel line PL-01,Body line,Transfer press line with end-of-line inspection,2000,Car body panel,2020,body_panel

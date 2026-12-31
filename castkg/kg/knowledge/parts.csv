@@ -1,0 +1,40 @@
+id,name,aliases,component_id,unit_cost_inr,lead_time_days,simulated
+SP-101,TCU heater element 9 kW,heater element|tcu heater|heater cartridge,CMP-TCU,18500,21,true
+SP-102,TCU circulation pump seal kit,tcu pump seal|pump seal kit,CMP-TCU,4200,10,true
+SP-103,Die thermocouple type K,thermocouple|type k thermocouple,CMP-THERMOCOUPLE,1150,5,true
+SP-104,Hand-held die surface temperature probe,temperature probe|surface probe|hand-held probe,CMP-THERMOCOUPLE,22000,14,true
+SP-105,Quick-connect water fitting 1/2 inch,quick-connect fitting|quick connect|water fitting,CMP-COOLING,650,3,true
+SP-106,High-temperature cooling hose set,cooling hose|hose set,CMP-COOLING,3800,7,true
+SP-107,Water flow regulator valve,flow regulator|water flow valve|regulator valve,CMP-COOLING,5600,10,true
+SP-108,Die spray nozzle set,spray nozzles|nozzle set,CMP-SPRAY,7900,12,true
+SP-109,Spray manifold valve,manifold valve|spray valve,CMP-SPRAY,12400,15,true
+SP-110,Plunger tip 100 mm,plunger tip|shot tip,CMP-SHOT-END,9800,10,true
+SP-111,Shot sleeve 100 mm,shot sleeve,CMP-SHOT-END,145000,45,true
+SP-112,Plunger lubricant dosing nozzle,lube nozzle|plunger lube nozzle|dosing nozzle,CMP-SHOT-END,2300,7,true
+SP-113,Vacuum shut-off valve,vacuum valve|shut-off valve,CMP-VACUUM,38000,30,true
+SP-114,Vacuum filter cartridge,vacuum filter|filter cartridge,CMP-VACUUM,2900,7,true
+SP-115,Chill vent insert,chill vent|vent insert|vent block,CMP-DIE,16500,20,true
+SP-116,Overflow insert,overflow insert,CMP-DIE,11200,20,true
+SP-117,Spare cavity insert (deck face),cavity insert|deck face insert|die insert,CMP-DIE,480000,60,true
+SP-118,Ejector pin set,ejector pins|ejector pin,CMP-DIE,6500,10,true
+SP-119,Hydraulic cylinder seal kit,hydraulic seal kit|cylinder seals,CMP-HYDRAULICS,8700,14,true
+SP-120,Accumulator nitrogen charging kit,nitrogen charging kit|accumulator kit,CMP-HYDRAULICS,14000,21,true
+SP-121,Graphite degassing rotor,degassing rotor|rotor,CMP-MELT,26000,25,true
+SP-122,Degassing rotor shaft,rotor shaft|degassing shaft,CMP-MELT,19500,25,true
+SP-123,Ceramic foam filter (pack of 10),ceramic foam filter|ceramic filter|melt filter,CMP-MELT,3200,7,true
+SP-124,Drossing and skimming tool,skimming tool|drossing tool|skimmer,CMP-MELT,2100,5,true
+SP-125,Die polishing kit,polishing kit|die polish,CMP-DIE,5400,7,true
+SP-126,Clamp force (tie-bar strain) sensor,clamp force sensor|tie-bar sensor|strain sensor,CMP-CLAMP,31000,30,true
+SP-127,Die release agent concentrate 200 L,release agent concentrate|lubricant concentrate,CMP-SPRAY,52000,10,true
+SP-128,Fine abrasive and polishing kit,sim-scr-001|abrasive and polishing kit,CMP-REWORK-BOOTH,899,7,true
+SP-129,Colour-matched touch-up paint kit,sim-scr-002|touch-up paint kit|touch-up paint,CMP-REWORK-BOOTH,749,7,true
+SP-130,Paintless dent-repair tool set,sim-den-001|pdr tool set|dent repair tools,CMP-REWORK-BOOTH,2499,14,true
+SP-131,Body filler and applicator kit,sim-den-002|body filler|filler kit,CMP-REWORK-BOOTH,1099,7,true
+SP-132,Corrosion-removal abrasive kit,sim-rus-001|corrosion removal kit|rust removal kit,CMP-REWORK-BOOTH,649,7,true
+SP-133,Corrosion-protection coating kit,sim-rus-002|corrosion protection kit|anti-corrosion coating kit,CMP-REWORK-BOOTH,1399,10,true
+SP-134,Replacement outer panel,sim-rus-003|replacement panel,CMP-REWORK-BOOTH,8999,21,true
+SP-135,Die polishing stone set,die polishing stones|polishing stones|die stones,CMP-STAMP-DIE,3200,7,true
+SP-136,Washer brush roll,washer brush roll,CMP-BLANK-WASHER,15500,28,true
+SP-137,Oiler spray nozzle set,oiler nozzle set|oiler spray nozzles,CMP-BLANK-OILER,6800,21,true
+SP-138,Rack dunnage pad set,dunnage pad set|dunnage pads|rack pads,CMP-PANEL-RACKS,2400,10,true
+SP-139,VCI cover sheets (pack of 50),vci cover sheets|vci sheets,CMP-PANEL-RACKS,1800,7,true

@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What repair steps are recommended for scratches?",
+    "expected": [
+      "scratch-step-01",
+      "scratch-step-02",
+      "scratch-step-03"
+    ]
+  },
+  {
+    "question": "Which scratch repair parts are in stock?",
+    "expected": [
+      "SIM-SCR-001",
+      "14",
+      "SIM-SCR-002",
+      "4"
+    ]
+  },
+  {
+    "question": "How should a dented panel be repaired?",
+    "expected": [
+      "dent-step-01",
+      "dent-step-02",
+      "dent-step-03"
+    ]
+  },
+  {
+    "question": "What parts may be required for dent repair?",
+    "expected": [
+      "SIM-DEN-001",
+      "SIM-DEN-002"
+    ]
+  },
+  {
+    "question": "Which rust repair part is out of stock?",
+    "expected": [
+      "SIM-RUS-002",
+      "out_of_stock",
+      "quantity=0"
+    ]
+  },
+  {
+    "question": "Does a normal panel need repair steps or parts?",
+    "expected": [
+      "no repair steps or parts"
+    ]
+  },
+  {
+    "question": "What is the stock quantity and price of SIM-RUS-002?",
+    "expected": [
+      "SIM-RUS-002",
+      "quantity=0",
+      "1399"
+    ]
+  },
+  {
+    "question": "What is the price of SIM-DEN-001?",
+    "expected": [
+      "SIM-DEN-001",
+      "2499"
+    ]
+  },
+  {
+    "question": "What does image IMG-SCRATCH show?",
+    "expected": [
+      "IMG-SCRATCH",
+      "Human-reviewed"
+    ]
+  },
+  {
+    "question": "Compare scratch and dent repair parts.",
+    "expected": [
+      "SIM-SCR-001",
+      "SIM-DEN-001"
+    ]
+  }
+]
